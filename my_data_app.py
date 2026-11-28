@@ -113,6 +113,9 @@ load_('data/books_raw.csv', 'Books to Scrape data', 'b')
 load_('data/gaaraas_raw.csv', 'Gaaraas data', 'g')
 load_('data/motos_raw.csv', 'Dakar-Auto motos data', 'm')
 load_('data/bulletins_raw.csv', 'Bulletins météo data', 'w')
+load_('data/books_webscraper.csv', 'Books to Scrape data (Web Scraper)', 'bw')
+load_('data/gaaraas_webscraper.csv', 'Gaaraas data (Web Scraper)', 'gw')
+load_('data/motos_webscraper.csv', 'Dakar-Auto motos data (Web Scraper)', 'mw')
 
 
 # Dashboard

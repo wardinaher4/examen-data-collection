@@ -7,7 +7,7 @@ Scraping (Selenium), extraction de tables PDF (pdfplumber), nettoyage, base de d
 | `Examen_Data_Collection.ipynb` | **Notebook unique** : scraping Selenium (Books to Scrape, Gaaraas, Dakar-Auto motos & scooters), bulletins météo (PDF), nettoyage, base SQL |
 | `my_data_app.py` | Application Streamlit : scraper, télécharger les données brutes, dashboard des données nettoyées, formulaires |
 | `scraping.db` | Base SQLite : tables `*_raw` (non nettoyées) et `*_clean` (nettoyées) |
-| `data/` | CSV bruts (`*_raw.csv`) et nettoyés (`*_clean.csv`) |
+| `data/` | CSV bruts (`*_raw.csv`), nettoyés (`*_clean.csv`) et exportés avec Web Scraper (`*_webscraper.csv`) |
 | `Bulletins_2020/`, `Bulletins_2021/` | PDF des bulletins climatologiques (ANACIM) |
 | `formulaires/` | XLSForm à importer dans Kobo + script Google Apps Script pour Google Forms |
 | `.streamlit/config.toml` | Thème de l'application |
