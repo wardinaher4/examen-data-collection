@@ -1,0 +1,73 @@
+{
+ "_id": "gaaraas_dakar_auto",
+ "startUrl": [
+  "https://www.gaaraas.com/fr/users/dakar-auto?page=[1-13]"
+ ],
+ "selectors": [
+  {
+   "id": "annonce",
+   "type": "SelectorElement",
+   "parentSelectors": [
+    "_root"
+   ],
+   "selector": "a.common-ad-card",
+   "multiple": true,
+   "delay": 0
+  },
+  {
+   "id": "titre",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.specification-section h4",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "region",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.location",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "prix",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "span.price",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "kilometrage",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.ad-vehicle-mileage div.value",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "boite_vitesses",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.transmission span",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  }
+ ]
+}

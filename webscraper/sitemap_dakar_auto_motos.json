@@ -1,0 +1,73 @@
+{
+ "_id": "dakar_auto_motos",
+ "startUrl": [
+  "https://dakar-auto.com/senegal/motos-and-scooters-3?&page=[1-55]"
+ ],
+ "selectors": [
+  {
+   "id": "annonce",
+   "type": "SelectorElement",
+   "parentSelectors": [
+    "_root"
+   ],
+   "selector": "div.listings-cards__list-item",
+   "multiple": true,
+   "delay": 0
+  },
+  {
+   "id": "titre",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "h2.listing-card__header__title a",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "prix",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "h3.listing-card__header__price",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "etat",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "small.badge",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "adresse",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "div.entry-zone-address",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "attributs",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "annonce"
+   ],
+   "selector": "ul.listing-card__attribute-list",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  }
+ ]
+}

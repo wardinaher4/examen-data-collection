@@ -1,0 +1,986 @@
+marque,modele,annee,prix,etat,adresse,kilometrage
+Honda,X-ADV,2024,3700000.0,Occasion,Virage Dakar,1.0
+Honda,CBF,2007,1500000.0,Occasion,Parcelles Assainies Dakar,11000.0
+SYM,125S,2023,620000.0,Occasion,Rufisque Dakar,1200.0
+Yamaha,TMax,2023,4300000.0,Occasion,VDN Dakar,1.0
+Yamaha,X-Max,2025,800000.0,Occasion,Sicap Baobab Dakar,250.0
+Honda,X-ADV,2021,810000.0,Occasion,Cambérène Dakar,350.0
+KTM,jakarta,2025,220000.0,Occasion,VDN Dakar,6000.0
+Yamaha,Tricker,2025,950000.0,Neuf,Sicap Sacré Coeur Dakar,1.0
+Yamaha,MT,2017,1800000.0,Occasion,Saint-Louis Saint-Louis,39000.0
+Haouju,Haouju,2024,580000.0,Occasion,Médina Dakar,2777.0
+Suzuki,Address,2023,600000.0,Occasion,Mermoz Sacré-Coeur Dakar,200.0
+Yamaha,Tracer,2017,2150000.0,Occasion,Ouest Foire Dakar,50.0
+Piaggio,Liberty,2022,400000.0,Occasion,Mbao Dakar,12000.0
+Honda,XRV Africa Twin,2018,3900000.0,Occasion,Plateau Dakar,12000.0
+Honda,CB Hornet,2003,1100000.0,Occasion,Almadies Dakar,20000.0
+Honda,SH,2018,1350000.0,Occasion,Point-E Dakar,32000.0
+Yamaha,Majesty,2006,300000.0,Occasion,Sicap Liberté Dakar,50000.0
+Yamaha,TMax,2020,3900000.0,Occasion,Ouakam Dakar,14000.0
+Yamaha,X-Max,2020,1200000.0,Neuf,Yoff Dakar,10000.0
+Honda,CBF,2014,1150000.0,Occasion,Grand-Dakar Dakar,55000.0
+Piaggio,Xevo,2012,490000.0,Occasion,Parcelles Assainies Dakar,1.0
+Aprilia,Mojito,2018,300000.0,Occasion,Grand-Dakar Dakar,150.0
+BMW,GS,2019,4900000.0,Occasion,Sicap Liberté Dakar,20000.0
+BMW,GS,2021,2500000.0,Occasion,Sicap Liberté Dakar,17000.0
+Ducati,999,2024,7900000.0,Occasion,Sicap Liberté Dakar,500.0
+BMW,R,2023,4900000.0,Occasion,Sicap Liberté Dakar,7000.0
+BMW,GS,2023,6900000.0,Occasion,Sicap Liberté Dakar,2000.0
+BMW,GS,2022,5500000.0,Occasion,Sicap Liberté Dakar,17000.0
+BMW,F,2020,3500000.0,Neuf,Sicap Liberté Dakar,4000.0
+Ducati,Scrambler,2017,2500000.0,Occasion,Sicap Liberté Dakar,13000.0
+BMW,F,2023,4900000.0,Occasion,Sicap Liberté Dakar,9000.0
+Honda,NSS Forza,2023,3900000.0,Occasion,Sicap Liberté Dakar,14000.0
+BMW,S,2023,5900000.0,Occasion,Sicap Liberté Dakar,3000.0
+BMW,GS,2020,5900000.0,Occasion,Sicap Liberté Dakar,20000.0
+BMW,GS,2020,5500000.0,Occasion,Sicap Liberté Dakar,17000.0
+BMW,S,2023,5900000.0,Occasion,Sicap Liberté Dakar,500.0
+Beverly,350i,2016,1600000.0,Neuf,Hann Bel-Air Dakar,52917.0
+Honda,SH,2016,375000.0,Occasion,Sicap Liberté Dakar,15000.0
+Honda,SH,2023,1900000.0,Occasion,Plateau Dakar,14000.0
+Honda,PCX,2019,650000.0,Occasion,Mbao Dakar,1.0
+KTM,jakarta,2021,350000.0,Occasion,Point-E Dakar,1000.0
+KTM,SX,2015,1400000.0,Occasion,Guédiawaye Dakar,1.0
+Yamaha,TMax,2012,2350000.0,Occasion,VDN Dakar,101000.0
+Yamaha,TMax,2012,2300000.0,Occasion,VDN Dakar,98000.0
+Yamaha,TMax,2012,2350000.0,Occasion,VDN Dakar,98000.0
+Piaggio,Liberty,2020,320000.0,Occasion,Hann Maristes Dakar,2533.0
+Peugeot,Tweet,2022,350000.0,Neuf,Scat Urbam Dakar,1000.0
+Kymco,Mxer,2020,400000.0,Occasion,Sipres Dakar,390.0
+Kymco,People,2017,450000.0,Occasion,Hann Bel-Air Dakar,25000.0
+Piaggio,Beverly,2011,400000.0,Occasion,Ouest Foire Dakar,250.0
+Piaggio,Carnaby,2009,550000.0,Neuf,Kaolack Kaolack,51122.0
+Kymco,Xciting,2021,1800000.0,Occasion,Mamelles Dakar,20000.0
+KTM,SMR,2013,1850000.0,Neuf,Thiaroye Dakar,21500.0
+KTM,jakarta,2023,350000.0,Occasion,Point-E Dakar,10000.0
+Kymco,Agility,2021,380000.0,Occasion,Hann Maristes Dakar,56586.0
+Triumph,Sprint,2000,1600000.0,Occasion,Sicap Sacré Coeur Dakar,64000.0
+Suzuki,GSX-F,1994,1200000.0,Occasion,Sicap Sacré Coeur Dakar,56500.0
+BMW,GS,2015,3500000.0,Neuf,Keur Massar Dakar,29590.0
+Peugeot,Scoot,2019,750000.0,Occasion,Biscuiterie Dakar,6000.0
+Yamaha,X-Max,2006,700000.0,Occasion,Sicap Liberté Dakar,78000.0
+Suzuki,Burgman,2021,1300000.0,Occasion,Nord Foire Dakar,63000.0
+Kymco,Xciting,2021,1900000.0,Occasion,Liberté 6 extension Dakar,5000.0
+Honda,XRV Africa Twin,2018,3600000.0,Occasion,Plateau Dakar,11900.0
+Yamaha,MT-09-TRACER,2019,2500000.0,Neuf,Golf Dakar,57000.0
+Yamaha,TMax,2019,2400000.0,Occasion,Golf Dakar,1.0
+Piaggio,Zip,2018,350000.0,Occasion,Plateau Dakar,15.0
+Honda,NSS Forza,2016,800000.0,Occasion,Cambérène Dakar,500.0
+Yamaha,TMax,2012,1800000.0,Occasion,Pikine Nord Dakar,83000.0
+Yamaha,MT,2018,2500000.0,Neuf,Saint-Louis Saint-Louis,37000.0
+Yamaha,TMax,2021,4500000.0,Occasion,Hann Maristes Dakar,23000.0
+Suzuki,UC-Epicuro,2022,350000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,20000.0
+Kymco,Dink,2017,175000.0,Occasion,Guédiawaye Dakar,150000.0
+Kawasaki,Ninja,2018,1500000.0,Occasion,Hann Maristes Dakar,1.0
+Honda,CB,2021,3500000.0,Occasion,Parcelles Assainies Dakar,9000.0
+Piaggio,Beverly,2018,14000000.0,Occasion,Guédiawaye Dakar,1.0
+Yamaha,X-Max,2020,600000.0,Occasion,Keur Massar Dakar,1.0
+Yamaha,X-Max,2020,1600000.0,Neuf,Mamelles Dakar,11000.0
+Piaggio,Beverly,2018,1500000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,1.0
+Yamaha,TMax,2008,1400000.0,Occasion,Guédiawaye Dakar,1.0
+Yamaha,X-Max,2018,1600000.0,Occasion,Liberté 6 extension Dakar,1.0
+Piaggio,Liberty,2010,330000.0,Occasion,Cité Keur gorgui Dakar,121000.0
+Piaggio,Xevo,2017,450000.0,Occasion,Guédiawaye Dakar,300.0
+Honda,SH,2012,550000.0,Occasion,Ouakam Dakar,98000.0
+KTM,Super Adventure,2021,4300000.0,Occasion,Hann Maristes Dakar,20000.0
+Yamaha,DT,2011,390000.0,Occasion,Mermoz Sacré-Coeur Dakar,28000.0
+Beverly,350i,2016,250000.0,Occasion,Yeumbeul Nord Dakar,23789.0
+Yamaha,X-Max,2016,1000000.0,Occasion,Sicap Dieuppeul Dakar,42000.0
+Piaggio,Zip,2017,280000.0,Occasion,Ziguinchor Ziguinchor,250.0
+Yamaha,X-Max,2019,1200000.0,Occasion,Amitié Dakar,1.0
+Honda,SH,2015,480000.0,Occasion,Rufisque Dakar,1111.0
+BMW,GS,2015,3500000.0,Occasion,Cité Avion Dakar,29000.0
+Honda,SH,2016,700000.0,Occasion,Tivaouane Peulh Dakar,23027.0
+Piaggio,Liberty,2018,600000.0,Occasion,Grand-Yoff Dakar,1.0
+Aprilia,Moto,2005,650000.0,Occasion,Patte d'oie Dakar,1500.0
+Kymco,Scout,2010,650000.0,Occasion,Thiès Thiès,10000.0
+Yamaha,MT,2021,1730000.0,Occasion,Fann Dakar,1.0
+Honda,CB,2021,2200000.0,Occasion,Fann Dakar,4900.0
+KTM,Duke,2022,2850000.0,Occasion,Fann Dakar,2000.0
+Honda,SH,2020,550000.0,Occasion,Mermoz Sacré-Coeur Dakar,167.0
+Honda,PCX,2018,1100000.0,Occasion,Plateau Dakar,30000.0
+Honda,CB,2018,2000000.0,Occasion,Cité Keur gorgui Dakar,39000.0
+Kawasaki,Versys,2021,2700000.0,Occasion,Almadies Dakar,1.0
+Yamaha,X-Max,2006,700000.0,Occasion,Zone Industrielle Dakar,1.0
+Aprilia,RS,2005,250000.0,Occasion,Mermoz Sacré-Coeur Dakar,1.0
+Gilera,runner fx,2021,350000.0,Neuf,Mermoz Sacré-Coeur Dakar,120.0
+Piaggio,NRG,2020,300000.0,Neuf,Mermoz Sacré-Coeur Dakar,120.0
+Piaggio,runner,2018,1100000.0,Occasion,Almadies Dakar,30000.0
+Honda,CB,2022,1350000.0,Occasion,Fann Dakar,1700.0
+BMW,GS,2022,4500000.0,Occasion,Fann Dakar,3000.0
+Piaggio,GT,2017,1000000.0,Occasion,Sicap Dieuppeul Dakar,7000.0
+Piaggio,Beverly,2016,550000.0,Occasion,Guédiawaye Dakar,1.0
+Piaggio,Zip,2019,340000.0,Occasion,Plateau Dakar,3400.0
+Piaggio,Liberty,2020,500000.0,Occasion,Parcelles Assainies Dakar,1.0
+Yamaha,MT,2022,2200000.0,Neuf,Almadies Dakar,1.0
+Beverly,350i,2019,1650000.0,Occasion,Liberté 6 Dakar,1.0
+Honda,SH,2019,750000.0,Occasion,Rufisque Dakar,1.0
+Honda,SH,2021,2500000.0,Occasion,Parcelles Assainies Dakar,16000.0
+Yamaha,X-Max,2022,2500000.0,Neuf,Parcelles Assainies Dakar,1.0
+Honda,SH,2021,3850000.0,Neuf,Parcelles Assainies Dakar,1.0
+Yamaha,YBR,2021,1600000.0,Occasion,Liberté 6 extension Dakar,1.0
+BMW,R,2022,8500000.0,Neuf,Sicap Dieuppeul Dakar,1.0
+Honda,SH,2008,450000.0,Occasion,Malika Dakar,12000.0
+Yamaha,MT-09-TRACER,2021,1730000.0,Occasion,Fann Dakar,1.0
+Yamaha,MT,2020,2680000.0,Occasion,Fann Dakar,5000.0
+Kawasaki,Brute Force,2018,2290000.0,Occasion,Ouakam Dakar,27000.0
+Suzuki,RG,2000,350000.0,Occasion,Grand-Dakar Dakar,1.0
+Piaggio,Liberty,2017,220000.0,Occasion,Sicap Dieuppeul Dakar,1.0
+Bajaj,CT125,2022,675000.0,Neuf,Hlm Dakar,1.0
+Kymco,bw,2017,350000.0,Neuf,Guédiawaye Dakar,1.0
+Haouju,Haouju,2019,250000.0,Occasion,Fann Dakar,1.0
+BMW,G,2018,5750000.0,Occasion,Plateau Dakar,18.0
+Yamaha,CX300,2017,5500000.0,Occasion,Parcelles Assainies Dakar,1.0
+Piaggio,Bravo,2016,250000.0,Occasion,Ouakam Dakar,1.0
+Piaggio,X9,2015,70000.0,Occasion,Bargny Dakar,5.0
+Suzuki,TL,2019,2500000.0,Occasion,Plateau Dakar,24.0
+Cagiva,cayon,2021,180000.0,Occasion,Malika Dakar,1.0
+Yamaha,NMAX,2012,450000.0,Occasion,Hann Maristes Dakar,160.0
+Yamaha,X-Max,2015,700000.0,Occasion,Nord Foire Dakar,1.0
+BMW,GS,2020,6000000.0,Occasion,Plateau Dakar,20.0
+Honda,FJS Silver Wing,2019,1300000.0,Occasion,Almadies Dakar,1.0
+Honda,PS,2012,380000.0,Occasion,Yoff Dakar,125.0
+Honda,CB,2019,625000.0,Occasion,Cambérène Dakar,1.0
+Yamaha,GT,2009,290000.0,Occasion,Mermoz Sacré-Coeur Dakar,50.0
+Honda,SH,2008,500000.0,Occasion,Malika Dakar,40000.0
+Honda,CB,2018,250000.0,Occasion,Mamelles Dakar,35000.0
+Yamaha,Tracer,2018,2500000.0,Occasion,Almadies Dakar,1.0
+Honda,AFS Wave,2021,2200000.0,Occasion,Parcelles Assainies Dakar,3700.0
+Yamaha,yamaha-fazer-600,2020,3000000.0,Occasion,Parcelles Assainies Dakar,6000.0
+BMW,GS,2021,3500000.0,Occasion,Mbour Thiès,11000.0
+Honda,SH,2020,320000.0,Occasion,Nord Foire Dakar,125.0
+BMW,C,2017,3400000.0,Occasion,Cité Avion Dakar,27000.0
+Piaggio,Gilera,2009,550000.0,Occasion,Gibraltar Dakar,12000.0
+Yamaha,NMAX,2017,950000.0,Occasion,Plateau Dakar,1.0
+BMW,F,2019,2700000.0,Occasion,Hann Maristes Dakar,11101.0
+Yamaha,GRIZZLY-550,2008,3380000.0,Occasion,Mbour Thiès,15000.0
+Kymco,Dink,2007,375000.0,Neuf,Pikine Nord Dakar,1.0
+Kymco,Dink,2022,475000.0,Neuf,Pikine Nord Dakar,1.0
+Honda,XL Transalp,1995,1400000.0,Occasion,Grand-Yoff Dakar,77160.0
+Yamaha,Tracer,2020,2500000.0,Occasion,Tivaouane Peulh Dakar,45000.0
+Honda,CBR,2017,1500000.0,Occasion,VDN Dakar,1.0
+Piaggio,NRG,2019,250000.0,Occasion,Hann Bel-Air Dakar,1.0
+Honda,SH,2000,450000.0,Occasion,Dieuppeul Derklé Dakar,47304.0
+Honda,FES Pantheon,2006,300000.0,Occasion,Médina Dakar,1.0
+KTM,jakarta,2022,400000.0,Occasion,Dieuppeul Derklé Dakar,580.0
+Yamaha,T-Max,2021,800000.0,Occasion,Hlm Dakar,12000.0
+Honda,X-ADV,2022,800000.0,Occasion,Hlm Dakar,12000.0
+Honda,X-ADV,2020,3500000.0,Occasion,Plateau Dakar,19000.0
+Honda,SH,2010,600000.0,Occasion,Plateau Dakar,1.0
+Yamaha,Iron,2016,2750000.0,Occasion,Hann Maristes Dakar,1.0
+Piaggio,Beverly,2020,1400000.0,Occasion,Liberté 6 Dakar,1.0
+Yamaha,Majesty,2006,750000.0,Occasion,Nord Foire Dakar,49000.0
+Yamaha,X-Max,2020,1600000.0,Occasion,Liberté 6 Dakar,1.0
+Piaggio,Vespa,2020,550000.0,Occasion,Mbao Dakar,1.0
+Honda,NSS Forza,2020,1700000.0,Occasion,Pikine Ouest Dakar,29150.0
+Yamaha,X-Max,2012,700000.0,Occasion,Thiès Thiès,1.0
+BMW,R1150,2006,1850000.0,Occasion,Yoff Dakar,1.0
+Yamaha,X-Max,2019,1100000.0,Occasion,Liberté 6 Dakar,1.0
+Kawasaki,KLR-650,2019,1850000.0,Occasion,Almadies Dakar,1.0
+Piaggio,Carnaby,2008,350000.0,Occasion,Mbour Thiès,1.0
+Piaggio,Beverly,2015,1200000.0,Occasion,Dieuppeul Derklé Dakar,32000.0
+Piaggio,Gilera,2019,790000.0,Occasion,Hann Maristes Dakar,12000.0
+Vespa,LML,2009,800000.0,Occasion,Patte d'oie Dakar,1.0
+KTM,RC,2008,550000.0,Occasion,Ouakam Dakar,8000.0
+Honda,X-ADV,2019,3800000.0,Occasion,Yoff Dakar,1.0
+Honda,XRV Africa Twin,2020,5500000.0,Occasion,Plateau Dakar,1.0
+Yamaha,X-Max,2010,520000.0,Occasion,Médina Dakar,12000.0
+Piaggio,Free,2008,350000.0,Occasion,Plateau Dakar,25000.0
+Honda,XRV Africa Twin,2018,3250000.0,Occasion,Sicap Foire Dakar,1.0
+Vespa,LX,2017,325000.0,Occasion,Pikine Nord Dakar,1.0
+BMW,GS,2014,2700000.0,Occasion,Hann Bel-Air Dakar,68000.0
+Yamaha,XT 600,2016,1400000.0,Occasion,Ouakam Dakar,1.0
+Yamaha,X-Max,2014,650000.0,Occasion,Fatick Fatick,32000.0
+Honda,SH,2016,850000.0,Occasion,Mermoz Sacré-Coeur Dakar,12000.0
+Yamaha,FZ,2011,700000.0,Occasion,Plateau Dakar,40000.0
+Honda,SH,2012,350000.0,Occasion,Mamelles Dakar,12000.0
+Piaggio,Liberty,2016,190000.0,Occasion,Liberté 6 Dakar,12000.0
+Malaguty,XSM,2018,380000.0,Occasion,Point-E Dakar,12000.0
+Kymco,kymco-like,2008,450000.0,Occasion,Pikine Ouest Dakar,53761.0
+Piaggio,Liberty,2012,450000.0,Occasion,Malika Dakar,12000.0
+Honda,CBR,2006,1600000.0,Occasion,Dieuppeul Derklé Dakar,15000.0
+Dirt,bike 145cc,2018,500000.0,Occasion,Saly Portudal Thiès,12000.0
+Yamaha,Niken,2021,5000000.0,Occasion,Almadies Dakar,3000.0
+Yamaha,X-City,2012,800000.0,Occasion,Mbao Dakar,12000.0
+Honda,SH,2008,680000.0,Occasion,Diamaguene Sicap Mbao Dakar,65437.0
+CF,Moto TERRALANDER 625,2010,3500000.0,Occasion,Rufisque Dakar,12000.0
+Honda,AFS Wave,2010,380000.0,Occasion,Sicap Liberté Dakar,12000.0
+Suzuki,Address,2010,700000.0,Occasion,Mermoz Sacré-Coeur Dakar,180.0
+BMW,GS,2013,2400000.0,Occasion,Hann Maristes Dakar,60000.0
+Piaggio,Zip,2018,200000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,12000.0
+Honda,CB Hornet,2014,1200000.0,Occasion,Dalifort Dakar,12000.0
+Ducati,Scrambler,2018,800000.0,Occasion,Hlm Dakar,20000.0
+Honda,CBR,2018,2000000.0,Occasion,Mamelles Dakar,12000.0
+KTM,jakarta,2020,390000.0,Neuf,Pikine Nord Dakar,10000.0
+Kymco,Grand Dink,2006,450000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,200.0
+Keeway,cityblade,2021,480000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,2000.0
+Yamaha,X-Max,2020,2000000.0,Occasion,Plateau Dakar,23000.0
+SYM,125S,2013,400000.0,Occasion,Grand-Yoff Dakar,12000.0
+Suzuki,Burgman,2007,500000.0,Occasion,Keur Massar Dakar,200000.0
+Harley,Davidson XG750,2015,4000000.0,Occasion,Sicap Sacré Coeur Dakar,12000.0
+Suzuki,Burgman,2019,1800000.0,Occasion,Hann Maristes Dakar,25000.0
+BMW,GS,2015,3200000.0,Occasion,Hann Maristes Dakar,30000.0
+BMW,GS,2019,3500000.0,Occasion,Sicap Foire Dakar,12000.0
+Piaggio,Fly,2008,800000.0,Neuf,Hlm Dakar,12000.0
+Yamaha,TMax,2008,800000.0,Neuf,Hlm Dakar,12000.0
+Honda,NSS Forza,2021,800000.0,Neuf,Hlm Dakar,12000.0
+Honda,X-ADV,2017,800000.0,Neuf,Hlm Dakar,12000.0
+Yamaha,MT,2021,800000.0,Neuf,Hlm Dakar,12000.0
+BMW,R,2021,800000.0,Neuf,Hlm Dakar,12000.0
+Honda,X-ADV,2020,800000.0,Neuf,Hlm Dakar,12000.0
+Honda,XRV Africa Twin,2021,800000.0,Neuf,Hlm Dakar,12000.0
+BMW,GS,2020,800000.0,Neuf,Hlm Dakar,12000.0
+BMW,GS,2021,800000.0,Neuf,Hlm Dakar,12000.0
+Yamaha,Majesty,2012,430000.0,Occasion,Gibraltar Dakar,12000.0
+Piaggio,X9,2014,650000.0,Occasion,Almadies Dakar,12000.0
+Suzuki,Address,2012,275000.0,Occasion,Yoff Dakar,12000.0
+Honda,CTX,2016,750000.0,Occasion,Liberté 6 Dakar,12000.0
+Piaggio,Liberty,2011,190000.0,Occasion,Hlm Dakar,12000.0
+Peugeot,Speedfight,2016,300000.0,Occasion,Ngor Dakar,12000.0
+Honda,XRV Africa Twin,2019,4000000.0,Occasion,Dieuppeul Derklé Dakar,12000.0
+BMW,GS,2014,2700000.0,Occasion,Hann Bel-Air Dakar,12000.0
+BMW,GS,2018,4000000.0,Occasion,Parcelles Assainies Dakar,12000.0
+Suzuki,Burgman,2019,1500000.0,Occasion,VDN Dakar,12000.0
+Piaggio,Beverly,2016,550000.0,Occasion,Grand-Yoff Dakar,12000.0
+Vespa,S,2014,600000.0,Occasion,Point-E Dakar,12000.0
+Piaggio,Fly,2005,1000000.0,Occasion,Almadies Dakar,12000.0
+Vespa,ET4,2015,500000.0,Occasion,Diamaguene Sicap Mbao Dakar,12000.0
+Piaggio,Fly,2018,380000.0,Occasion,Médina Dakar,12000.0
+Honda,CRF,2016,800000.0,Occasion,Guédiawaye Dakar,12000.0
+BMW,GS,2020,6000000.0,Occasion,Dieuppeul Derklé Dakar,12000.0
+BMW,GS,2021,8000000.0,Occasion,Dieuppeul Derklé Dakar,12000.0
+Suzuki,SV,2020,750000.0,Occasion,Mboro Thiès,12000.0
+Honda,PCX,2012,7000000.0,Occasion,Hlm Dakar,12000.0
+Piaggio,MP3,2007,650000.0,Occasion,Parcelles Assainies Dakar,12000.0
+Piaggio,Beverly,2021,1100000.0,Occasion,Almadies Dakar,12000.0
+Piaggio,Beverly,2016,350000.0,Occasion,Amitié Dakar,12000.0
+MBK,Stunt,2021,400000.0,Occasion,Médina Dakar,12000.0
+Honda,SH,2015,700000.0,Occasion,Fann Dakar,12000.0
+BMW,C,2016,90000.0,Occasion,Mermoz Sacré-Coeur Dakar,12000.0
+Honda,SH,2015,900000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,12000.0
+Yamaha,X-Enter,2013,520000.0,Occasion,Gueule-Tapée Fass Colobane Dakar,12000.0
+Kawasaki,Z750,2018,450000.0,Occasion,Nord Foire Dakar,12000.0
+Yamaha,Majesty,2012,480000.0,Occasion,Pikine Nord Dakar,12000.0
+Kymco,Agility,2021,450000.0,Occasion,Pikine Nord Dakar,12000.0
+Honda,FJS Silver Wing,2009,400000.0,Occasion,Sicap Sacré Coeur Dakar,12000.0
+Honda,CB,2021,3500000.0,Occasion,Sicap Foire Dakar,12000.0
+BMW,GS,2015,2300000.0,Occasion,Mamelles Dakar,45.0
+Yamaha,Aerox,2019,800000.0,Occasion,Hann Bel-Air Dakar,12000.0
+Peugeot,103,2016,160000.0,Occasion,Guédiawaye Dakar,12000.0
+KTM,690,2007,1500000.0,Occasion,Hann Bel-Air Dakar,12000.0
+Peugeot,103,2022,1550000.0,Occasion,Grand-Yoff Dakar,12000.0
+Yamaha,MT,2018,2500000.0,Occasion,Médina Dakar,12000.0
+Honda,SH,2016,600000.0,Occasion,Yoff Dakar,12000.0
+Yamaha,MT,2020,2500000.0,Occasion,Hlm Dakar,12000.0
+Suzuki,Burgman,2002,380000.0,Occasion,Pout Thiès,100000.0
+Aprilia,SR,2010,265000.0,Occasion,Guédiawaye Dakar,12000.0
+BMW,GS,2018,3300000.0,Occasion,Ngor Dakar,23200.0
+Piaggio,Bravo,2022,800000.0,Occasion,Ouakam Dakar,12000.0
+Kymco,Like,2015,475000.0,Occasion,Pikine Nord Dakar,6017.0
+Kymco,Agility-125,2021,450000.0,Occasion,Pikine Nord Dakar,12000.0
+Kymco,People,2016,475000.0,Occasion,Pikine Nord Dakar,12000.0
+Yamaha,Majesty,2016,480000.0,Occasion,Pikine Nord Dakar,12000.0
+BMW,GS,2020,3000000.0,Neuf,Mbao Dakar,58.0
+BMW,R,2004,3000000.0,Occasion,Sicap Sacré Coeur Dakar,12000.0
+Aprilia,Runner,2016,375000.0,Occasion,Pikine Ouest Dakar,120.0
+Piaggio,Beverly,2016,695000.0,Occasion,Pikine Ouest Dakar,12000.0
+BMW,G,2020,800000.0,Neuf,Point-E Dakar,12000.0
+BMW,G,2020,5000000.0,Neuf,Point-E Dakar,12000.0
+Yamaha,TMax,2017,800000.0,Neuf,Point-E Dakar,12000.0
+Honda,XRV Africa Twin,2021,800000.0,Neuf,Point-E Dakar,12000.0
+Kawasaki,Versys,2019,800000.0,Neuf,Point-E Dakar,12000.0
+Aprilia,SR,2017,280000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,850,2001,1100000.0,Occasion,Grand-Dakar Dakar,29134.0
+Bmw,K75,2019,800000.0,Occasion,Grand-Dakar Dakar,452125.0
+Piaggio,NRG-DD,2018,270000.0,Occasion,Grand-Dakar Dakar,1700.0
+Honda,sh-150,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,HONDA-JAZZ,2008,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,FMX-650,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,kymco-like,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2004,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,sh-150,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z1000,2017,2500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Stalker-kat,2017,230000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2004,275000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2012,280000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,HS,2005,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,690,2007,1450000.0,Occasion,Grand-Dakar Dakar,21500.0
+Yamaha,TDM,2001,1300000.0,Occasion,Grand-Dakar Dakar,30000.0
+Aprilia,Leonardo,2012,220000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,1000cm3,2010,140000.0,Occasion,Grand-Dakar Dakar,50.0
+Piaggio,MP3,2012,1250000.0,Occasion,Grand-Dakar Dakar,52000.0
+Ducati,Hypermotard-796,2011,1350000.0,Occasion,Grand-Dakar Dakar,20387.0
+KTM,450-exc,2006,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-city-250,2010,450000.0,Occasion,Grand-Dakar Dakar,38000.0
+Piaggio,NRG,2012,350000.0,Occasion,Grand-Dakar Dakar,200.0
+Kawasaki,Z800,2013,3000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,FZ-750-GENESIS,1990,900000.0,Occasion,Grand-Dakar Dakar,78350.0
+Piaggio,Lyberty-125-cc,2007,450000.0,Occasion,Grand-Dakar Dakar,57700.0
+Suzuki,GSF-650-Bandit,2008,1500000.0,Occasion,Grand-Dakar Dakar,20000.0
+Honda,750-INTEGRA-HONDA-2015,2015,1200000.0,Occasion,Grand-Dakar Dakar,14600.0
+Daelim,125cc,2014,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,FZ750-GENESIS,1990,900000.0,Occasion,Grand-Dakar Dakar,76510.0
+Suzuki,Bourgoumane,2018,975000.0,Occasion,Grand-Dakar Dakar,950.0
+Piaggio,NRG,2016,175000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesty-400,2015,500000.0,Occasion,Grand-Dakar Dakar,180.0
+Yamaha,MT-09-TRACER,2017,1800000.0,Occasion,Grand-Dakar Dakar,5000.0
+Piaggio,Liberty,2017,270000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2010,200000.0,Occasion,Grand-Dakar Dakar,90.0
+Honda,JAZZ,2012,550000.0,Occasion,Grand-Dakar Dakar,37000.0
+Yamaha,Bruin-250,2010,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,PIAGGIO,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,2007,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,SHI,2010,700000.0,Occasion,Grand-Dakar Dakar,2010.0
+Bmw,Gs650,2001,1508700.0,Occasion,Grand-Dakar Dakar,35000.0
+Bmw,YDSDJ5,2009,950000.0,Occasion,Grand-Dakar Dakar,5000.0
+Suzuki,Bourgoumane,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,majesty-250cm3,2012,430000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,380000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z 750,2012,1600000.0,Occasion,Grand-Dakar Dakar,44700.0
+Honda,Africa Twin,2012,1500000.0,Occasion,Grand-Dakar Dakar,71000.0
+Piaggio,Typoon,2012,160000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,majesty-250cm3,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Ybr-125,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,gsxr,2011,1600000.0,Occasion,Grand-Dakar Dakar,40000.0
+Ducati,848-Evo,2011,1000000.0,Occasion,Grand-Dakar Dakar,18000.0
+Kawasaki,ER6-N,2017,1900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2010,380000.0,Occasion,Grand-Dakar Dakar,20000.0
+Yamaha,T-Max,2010,2000000.0,Occasion,Grand-Dakar Dakar,23000.0
+Honda,INTEGRA-700,2016,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2014,2300000.0,Occasion,Grand-Dakar Dakar,13000.0
+Honda,INTEGRA-700,2015,1600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2012,240000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,640,2007,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,690-SMCR,2013,1900000.0,Occasion,Grand-Dakar Dakar,14000.0
+Yamaha,RAPTOR-700,2014,3800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z750r,2014,1300000.0,Occasion,Grand-Dakar Dakar,7000.0
+Piaggio,Beverly,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,600-hornet,2005,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z750,2011,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Aerox-Nitro,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z750r,2014,1300000.0,Occasion,Grand-Dakar Dakar,5000.0
+Yamaha,majesty-250cm3,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z750,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,Hayabusa,2010,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2010,390000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,125-EXC,2017,1000000.0,Occasion,Grand-Dakar Dakar,6800.0
+KTM,125-EXC,2015,1000000.0,Occasion,Grand-Dakar Dakar,6400.0
+Kawasaki,Z800,2016,2800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,ER6-N,2015,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Agility-125,2012,800000.0,Occasion,Grand-Dakar Dakar,35000.0
+Piaggio,ET300,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,SV650,2012,1000000.0,Occasion,Grand-Dakar Dakar,83800.0
+Suzuki,SV650,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,SV650,2012,850000.0,Occasion,Grand-Dakar Dakar,83800.0
+Piaggio,150-SUPER,2012,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,SH,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-Max,2012,1300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,SHI,2016,1300000.0,Occasion,Grand-Dakar Dakar,5000.0
+Honda,FORZA,2012,850000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X8,2012,295000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,FORZA,2012,495000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,FORZA,2012,595000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Bazooka-400,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,BMW-F650,2012,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Xciting-250,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Downtown,2015,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,BMW-F650,2010,2000000.0,Occasion,Grand-Dakar Dakar,34000.0
+Yamaha,Raptor-750,2013,4000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Ducati,Multistrada-1000-DS,2007,1100000.0,Occasion,Grand-Dakar Dakar,6000.0
+Bmw,BMW,2015,2000000.0,Occasion,Grand-Dakar Dakar,19000.0
+Piaggio,MP3,2014,500000.0,Occasion,Grand-Dakar Dakar,33000.0
+MBK,Rocket,2012,150000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Typoon,2012,165000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,Vivacity,2012,110000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,165000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,MBK-OVETO,2012,115000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,135000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,265000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Booster,2012,140000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Agility-125,2012,125000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,160000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2016,390000.0,Occasion,Grand-Dakar Dakar,32000.0
+Piaggio,Zip,2012,100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Zip,2012,135000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,FC,2012,135000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,furious-competition,2015,170000.0,Occasion,Grand-Dakar Dakar,33100.0
+Piaggio,MP3,2012,1300000.0,Occasion,Grand-Dakar Dakar,28000.0
+Piaggio,NRG,2012,135000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,A45A,2017,175000.0,Occasion,Grand-Dakar Dakar,500.0
+Piaggio,X9,2012,290000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,FC,2012,150000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Customized,2012,165000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,650cc,2012,125000.0,Occasion,Grand-Dakar Dakar,23600.0
+Suzuki,AX100,2015,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,R1,2012,1000000.0,Occasion,Grand-Dakar Dakar,55000.0
+Triumph,Daytona-675,2006,1550000.0,Occasion,Grand-Dakar Dakar,21708.0
+Honda,Transalp,1996,1300000.0,Occasion,Grand-Dakar Dakar,70000.0
+Kawasaki,Z1000,2013,1600000.0,Occasion,Grand-Dakar Dakar,75000.0
+Yamaha,R1,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,F700GS,2013,2100000.0,Occasion,Grand-Dakar Dakar,20000.0
+Triumph,Daytona-675,2012,2500000.0,Occasion,Grand-Dakar Dakar,15000.0
+Yamaha,Panthéon,2012,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-Max,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2004,240000.0,Occasion,Grand-Dakar Dakar,11000.0
+Honda,SH-125-ou-150,2007,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesty-400,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2007,110000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Leonardo,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,fz16,2012,950000.0,Occasion,Grand-Dakar Dakar,8000.0
+Piaggio,Beverly,2002,500000.0,Occasion,Grand-Dakar Dakar,51250.0
+Piaggio,X9,2003,475000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2010,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,Stree Triple,2015,2500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Ducati,620-multistrada,2005,1650000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,450,2007,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2013,2500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,swing-150,2012,375000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,150-SUPER,2012,1500000.0,Occasion,Grand-Dakar Dakar,33000.0
+Beta,400-rr,2016,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XTZ-750,1995,900000.0,Occasion,Grand-Dakar Dakar,65000.0
+Beta,400-rr,2016,800000.0,Occasion,Grand-Dakar Dakar,1.0
+Yamaha,yamaha-fazer-600,2002,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-city-250,2011,585000.0,Occasion,Grand-Dakar Dakar,10000.0
+Yamaha,350-CM3,2012,3000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,peu,2000,110000.0,Occasion,Grand-Dakar Dakar,150.0
+Piaggio,Liberty,2007,280000.0,Occasion,Grand-Dakar Dakar,140.0
+Yamaha,Ybr-125,2009,850000.0,Occasion,Grand-Dakar Dakar,16000.0
+KTM,jakarta,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,HONDA-CBR-1OOO,2013,2000000.0,Occasion,Grand-Dakar Dakar,2500.0
+Bmw,K75,1989,900000.0,Occasion,Grand-Dakar Dakar,100000.0
+Triumph,Stree Triple,2012,1700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,650-dr,1999,1800000.0,Occasion,Grand-Dakar Dakar,10000.0
+Yamaha,YBR,2009,900000.0,Occasion,Grand-Dakar Dakar,16000.0
+Piaggio,Nrj,2012,800000.0,Occasion,Grand-Dakar Dakar,4000.0
+Piaggio,MP3,2013,800000.0,Occasion,Grand-Dakar Dakar,7900.0
+Yamaha,1000cm3,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,450-LTR,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2007,300000.0,Occasion,Grand-Dakar Dakar,90000.0
+Yamaha,YZF-r6-600,2008,500000.0,Occasion,Grand-Dakar Dakar,37300.0
+Honda,Transalp,2007,1970000.0,Occasion,Grand-Dakar Dakar,120000.0
+Triumph,1050,2012,1500000.0,Occasion,Grand-Dakar Dakar,11000.0
+Kymco,People-S,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,150,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,peu,2015,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,x,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,SH,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,autre,2004,300000.0,Occasion,Grand-Dakar Dakar,145000.0
+Bmw,S1000,2012,4000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2000,325000.0,Occasion,Grand-Dakar Dakar,24100.0
+Suzuki,gsxr,2006,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,skylinner,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Zip,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,Ktm-690,2012,1700000.0,Occasion,Grand-Dakar Dakar,15000.0
+Yamaha,polaris,2003,1500000.0,Occasion,Grand-Dakar Dakar,40000.0
+Kawasaki,ER6-N,2014,2300000.0,Occasion,Grand-Dakar Dakar,6400.0
+Bmw,C-600-Sport,2014,800000.0,Occasion,Grand-Dakar Dakar,20146.0
+KTM,950-ADVENTURE,2007,1200000.0,Occasion,Grand-Dakar Dakar,30000.0
+Yamaha,majesty-250cm3,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z 750,2010,1000000.0,Occasion,Grand-Dakar Dakar,10700.0
+Kawasaki,Ninja,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,honda,2012,100000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,950-ADVENTURE,2010,1550000.0,Occasion,Grand-Dakar Dakar,1750.0
+Yamaha,V-Max,2014,6500000.0,Occasion,Grand-Dakar Dakar,9700.0
+Kawasaki,KLX-450-R,2011,2200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,240000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,MP3,2013,800000.0,Occasion,Grand-Dakar Dakar,57856.0
+Piaggio,MP3,2013,800000.0,Occasion,Grand-Dakar Dakar,57678.0
+Yamaha,XT600,2012,1600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,GS-1200,2010,3100000.0,Occasion,Grand-Dakar Dakar,60000.0
+Triumph,Tiger-1050,2011,1600000.0,Occasion,Grand-Dakar Dakar,31000.0
+Aprilia,Leonardo,2012,650000.0,Occasion,Grand-Dakar Dakar,36000.0
+Honda,FORESIGNT,2012,650000.0,Occasion,Grand-Dakar Dakar,29000.0
+Yamaha,1000cm3,2012,2800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Quad-grizzly-300,2012,2800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo-250,2010,800000.0,Occasion,Grand-Dakar Dakar,16000.0
+KTM,jakarta,2014,400000.0,Occasion,Grand-Dakar Dakar,150.0
+Honda,sh-150,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,ROUTIERE,2013,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,BMW-F650,2014,150000.0,Occasion,Grand-Dakar Dakar,2000.0
+Piaggio,X9,2009,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,450KXF,2015,800000.0,Occasion,Grand-Dakar Dakar,50000.0
+Piaggio,Free,2012,175000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,K75,1996,875000.0,Occasion,Grand-Dakar Dakar,37000.0
+Yamaha,X-city-250,2013,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Booster,2012,100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,GP-800,2013,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo,2014,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo,2013,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,500,2013,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo,2013,750000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,500,2014,750000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,690-SMCR,2008,1800000.0,Occasion,Grand-Dakar Dakar,10000.0
+Piaggio,X10,2013,780000.0,Occasion,Grand-Dakar Dakar,5000.0
+Piaggio,X10,2014,300000.0,Occasion,Grand-Dakar Dakar,8000.0
+Yamaha,majesty-250cm3,2004,650000.0,Occasion,Grand-Dakar Dakar,94000.0
+Suzuki,650 competition,2010,2000000.0,Occasion,Grand-Dakar Dakar,10000.0
+Piaggio,MP3,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Raptor,2006,1200000.0,Occasion,Grand-Dakar Dakar,12600.0
+Yamaha,r6,2012,2350000.0,Occasion,Grand-Dakar Dakar,3500.0
+Piaggio,ET,2005,150000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2006,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,299900.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,RAPTOR-350,2010,2300000.0,Occasion,Grand-Dakar Dakar,2700.0
+Yamaha,RAPTOR-700,2013,1850000.0,Occasion,Grand-Dakar Dakar,4660.0
+Honda,SH-125-ou-150,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Hyosung,hy150,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,sh-150,2012,300000.0,Occasion,Grand-Dakar Dakar,70000.0
+KTM,jakarta,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z750,2008,1600000.0,Occasion,Grand-Dakar Dakar,35000.0
+Kawasaki,Z 750,2008,1600000.0,Occasion,Grand-Dakar Dakar,35000.0
+Yamaha,XTE-600,2000,1500000.0,Occasion,Grand-Dakar Dakar,28850.0
+Kawasaki,Z750,2013,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,1000cm3,2012,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,SV-1000-S,2007,3900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,honda,2010,750000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Majesty,2006,650000.0,Occasion,Grand-Dakar Dakar,36000.0
+Honda,z-650,2012,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,650cc,1997,950000.0,Occasion,Grand-Dakar Dakar,43000.0
+Aprilia,Scarabeo,2006,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Cagiva,cayon,2012,750000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,2018 QUAD-250-GRIZZLY,2012,1900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Agility-125,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,r6,2012,1400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Leonardo-250cm3,2012,380000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,DR-400-SM,2006,1450000.0,Occasion,Grand-Dakar Dakar,6500.0
+Yamaha,FZ1,2011,2200000.0,Occasion,Grand-Dakar Dakar,30000.0
+Yamaha,FZ1,2009,2750000.0,Occasion,Grand-Dakar Dakar,30000.0
+Yamaha,FZ1,2011,2000000.0,Occasion,Grand-Dakar Dakar,30000.0
+Piaggio,X9,2007,650000.0,Occasion,Grand-Dakar Dakar,8.0
+Honda,sh-150,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Leonardo,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,booster--hors-serie,2012,750000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,TTR-600,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X8,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,NRG,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,DR,2007,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,4UN-TRX-850,1998,1800000.0,Occasion,Grand-Dakar Dakar,70000.0
+Yamaha,majesty-250cm3,2012,500000.0,Occasion,Grand-Dakar Dakar,24000.0
+Piaggio,X9,2012,650000.0,Occasion,Grand-Dakar Dakar,32000.0
+Bmw,S1000,2012,6000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,BMW-F650,2010,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Leonardo,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,RAPTOR-700,2006,1200000.0,Occasion,Grand-Dakar Dakar,4500.0
+Piaggio,MP3,2011,2400000.0,Occasion,Grand-Dakar Dakar,4000.0
+Aprilia,ATLANTIK,2005,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2010,1500000.0,Occasion,Grand-Dakar Dakar,20000.0
+Yamaha,Quad-grizzly-300,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2007,650000.0,Occasion,Grand-Dakar Dakar,10000.0
+Honda,Transalp,2006,1600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,FORZA-Z,2008,1234567.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,FORZA,2007,1000000.0,Occasion,Grand-Dakar Dakar,39500.0
+KTM,autre,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,DR-650-DJEBEL,1993,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,DINK-200i,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,furious-competition,2010,300000.0,Occasion,Grand-Dakar Dakar,3387.0
+Yamaha,GRIZZLY-550,2013,1300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Maxster,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XT-(E)-600,1993,1100000.0,Occasion,Grand-Dakar Dakar,60800.0
+Piaggio,x-evo,2011,900000.0,Occasion,Grand-Dakar Dakar,17000.0
+Yamaha,xj6,2013,2800000.0,Occasion,Grand-Dakar Dakar,4000.0
+Triumph,2012,2012,2500000.0,Occasion,Grand-Dakar Dakar,10000.0
+KTM,jakarta,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,majesty-250cm3,2010,395000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo,2012,500000.0,Occasion,Grand-Dakar Dakar,31000.0
+Aprilia,Sportcity,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,990,2008,2300000.0,Occasion,Grand-Dakar Dakar,60000.0
+Aprilia,Scarabeo-250,2007,5000000.0,Occasion,Grand-Dakar Dakar,70000.0
+Yamaha,X-Max,2011,600000.0,Occasion,Grand-Dakar Dakar,50000.0
+Honda,HONDA-JAZZ,1998,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,125-R,2004,1200000.0,Occasion,Grand-Dakar Dakar,1200.0
+Piaggio,polaris,2011,3600000.0,Occasion,Grand-Dakar Dakar,3000.0
+Gilera,Runner,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2011,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z1000,2006,1600000.0,Occasion,Grand-Dakar Dakar,21000.0
+Gilera,GP-800,2010,1250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,250,2006,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bombardier,650DS,2009,1350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Africa Twin,1990,1600000.0,Occasion,Grand-Dakar Dakar,57000.0
+MBK,Stunt,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,2018 QUAD-250-GRIZZLY,2010,2000000.0,Occasion,Grand-Dakar Dakar,2100.0
+Honda,sh-150,2004,450000.0,Occasion,Grand-Dakar Dakar,20000.0
+Yamaha,Raptor,2012,4000000.0,Occasion,Grand-Dakar Dakar,3500.0
+Yamaha,yfz-450,2008,350000.0,Occasion,Grand-Dakar Dakar,1500.0
+Kymco,dagangy,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,2005 Ape,2011,1200000.0,Occasion,Grand-Dakar Dakar,6100.0
+Triumph,Triple,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,250,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Typoon,2012,100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,Bourgoumane,2012,275000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,VFR 800,2009,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Rocket,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,MBK-OVETO,2012,280000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,950-super-moto,2010,2000000.0,Occasion,Grand-Dakar Dakar,20000.0
+MBK,Booster,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,hornet,2009,1200000.0,Occasion,Grand-Dakar Dakar,30000.0
+Yamaha,Majesti,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,majesty-250cm3,2000,639000.0,Occasion,Grand-Dakar Dakar,90000.0
+Yamaha,majesty-250cm3,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Faser,2012,3000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Ducati,848-Evo,2012,3500000.0,Occasion,Grand-Dakar Dakar,9481.0
+Gilera,Runner,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,450000.0,Occasion,Grand-Dakar Dakar,49000.0
+Triumph,Stree Triple,2011,1600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,Stree Triple,2011,1600000.0,Occasion,Grand-Dakar Dakar,13000.0
+Triumph,Stree Triple,2011,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,ER6-N,2012,2200000.0,Occasion,Grand-Dakar Dakar,3000.0
+Piaggio,ET,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Ninja,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Dominator,2004,1100000.0,Occasion,Grand-Dakar Dakar,45000.0
+Honda,Sh 300i,2012,1200000.0,Occasion,Grand-Dakar Dakar,2340.0
+KTM,990,2009,2800000.0,Occasion,Grand-Dakar Dakar,15000.0
+KTM,jakarta,2011,220000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Dink,2012,290000.0,Occasion,Grand-Dakar Dakar,26000.0
+Piaggio,X9,2008,800000.0,Occasion,Grand-Dakar Dakar,29000.0
+Bombardier,650DS,1995,800000.0,Occasion,Grand-Dakar Dakar,18.0
+Piaggio,BUGGY,2012,5000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,MP3,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-city-250,2012,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,Stree Triple,2008,1750000.0,Occasion,Grand-Dakar Dakar,10500.0
+Triumph,1050,2010,800000.0,Occasion,Grand-Dakar Dakar,26000.0
+Bmw,K1200RS,2012,100000.0,Occasion,Grand-Dakar Dakar,20.0
+Piaggio,Energy,2012,225000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Transalp,2012,3000000.0,Occasion,Grand-Dakar Dakar,19009.0
+Yamaha,yfz-450,2012,3000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,QUAD-LTZ-400,2012,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,TTR-250,2004,2500000.0,Occasion,Grand-Dakar Dakar,6856.0
+Yamaha,TTR-250,2004,2500000.0,Occasion,Grand-Dakar Dakar,7385.0
+Suzuki,250-OZARK,2012,2800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,QUAD-WOLVERINE,2012,3700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,QUAD-BIG-BEAR-250,2007,2700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,QUAD-250-BRUIN,2010,3400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,QUAD-450-RAPTOR,2012,4300000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,QUAD-525-SX,2012,4500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,350-rancher,2012,3500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bombardier,QUAD-200-RALLY,2005,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,450KXF,2012,4300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,125-VARADERO,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,350-grizzly,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,350-grizzly,2006,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,600-BELGARDA,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,DRZ-400,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Beta,400-rr,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,250-ttr,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,450-YFZ,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-city-250,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,K1200GT,2006,1500000.0,Occasion,Grand-Dakar Dakar,18000.0
+Bmw,R 100 GS,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,R1150RT,2012,800000.0,Occasion,Grand-Dakar Dakar,27000.0
+Bmw,K75,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,X9,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,DN-01,2012,4500000.0,Occasion,Grand-Dakar Dakar,421.0
+Honda,Panthéon,2005,400000.0,Occasion,Grand-Dakar Dakar,155000.0
+Honda,FORESIGNT,2010,750000.0,Occasion,Grand-Dakar Dakar,20000.0
+Yamaha,T-Max,2012,3800000.0,Occasion,Grand-Dakar Dakar,19000.0
+Yamaha,MBK-80-CC,2012,310000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,450-LTR,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Honda-CBR-600,2009,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-city-250,2009,900000.0,Occasion,Grand-Dakar Dakar,19000.0
+Aprilia,mana-850,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Daelim,125cc,2008,800000.0,Occasion,Grand-Dakar Dakar,2.0
+Honda,FORESIGNT,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,HONDA-JAZZ,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Forseight,1997,650000.0,Occasion,Grand-Dakar Dakar,47000.0
+Suzuki,125 EN,2008,1950000.0,Occasion,Grand-Dakar Dakar,18000.0
+Piaggio,150-SUPER,2012,990000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,WRF-250,2004,1700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2007,1800000.0,Occasion,Grand-Dakar Dakar,55000.0
+Aprilia,Sportcity,2012,599000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2012,875000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Sportcity,2012,495000.0,Occasion,Grand-Dakar Dakar,21000.0
+Piaggio,X9,2008,950000.0,Occasion,Grand-Dakar Dakar,15000.0
+Piaggio,Liberty,2010,400000.0,Occasion,Grand-Dakar Dakar,3100.0
+Yamaha,XC,2010,750000.0,Occasion,Grand-Dakar Dakar,31000.0
+Triumph,Daytona-675,2010,1800000.0,Occasion,Grand-Dakar Dakar,20100.0
+Kawasaki,V-Max,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Booster,2012,260000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,Stree Triple,2012,2300000.0,Occasion,Grand-Dakar Dakar,6110.0
+Honda,Dominator,2000,850000.0,Occasion,Grand-Dakar Dakar,63000.0
+Gilera,2-temps,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,990,2011,5200000.0,Occasion,Grand-Dakar Dakar,8000.0
+Aprilia,Scarabeo-250,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Scarabeo-250,2004,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,MP3,2012,1650000.0,Occasion,Grand-Dakar Dakar,23000.0
+Piaggio,MP3,2012,1650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,MP3,2012,1350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,MP3,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,MP3,2012,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,SHI,2009,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2002,800000.0,Occasion,Grand-Dakar Dakar,20813.0
+Piaggio,ET,2004,250000.0,Occasion,Grand-Dakar Dakar,25000.0
+Bmw,K1200GT,2004,2700000.0,Occasion,Grand-Dakar Dakar,27000.0
+Aprilia,sr-125,2006,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,tenere-660,1989,1000000.0,Occasion,Grand-Dakar Dakar,40000.0
+Kawasaki,KLR-650,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2012,1100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Dominator,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Hexagon,2012,400000.0,Occasion,Grand-Dakar Dakar,180.0
+Piaggio,X8,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,290000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2007,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2007,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,Bourgoumane,2009,650000.0,Occasion,Grand-Dakar Dakar,115000.0
+Kawasaki,Z1000,2011,3500000.0,Occasion,Grand-Dakar Dakar,130.0
+Piaggio,ET300,2012,1400000.0,Occasion,Grand-Dakar Dakar,156.0
+Piaggio,Zip,2006,160000.0,Occasion,Grand-Dakar Dakar,123.0
+Honda,SHI,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,125-R,2008,550000.0,Occasion,Grand-Dakar Dakar,14000.0
+Yamaha,Fz6,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,FZ1,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Moto,Morini Z,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,650cc,1997,600000.0,Occasion,Grand-Dakar Dakar,666.0
+Gilera,typhon-2-temps,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,supermotard-950,2012,3000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,2-temps,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,GS1150,2003,1500000.0,Occasion,Grand-Dakar Dakar,50000.0
+Piaggio,X9,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Majesty,2010,400000.0,Occasion,Grand-Dakar Dakar,125.0
+Honda,FORESIGNT,2012,195000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,1050,2012,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2011,2800000.0,Occasion,Grand-Dakar Dakar,14000.0
+Honda,SHI,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2010,250000.0,Occasion,Grand-Dakar Dakar,5000.0
+Triumph,Daytona-675,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,950,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Majesty,2011,100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,MBK,2010,450000.0,Occasion,Grand-Dakar Dakar,180.0
+Piaggio,Free,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XC,2012,600000.0,Occasion,Grand-Dakar Dakar,29000.0
+Piaggio,X8,2006,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2004,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,600-hornet,2011,2000000.0,Occasion,Grand-Dakar Dakar,26000.0
+Kawasaki,Z1000,2006,1300000.0,Occasion,Grand-Dakar Dakar,32000.0
+KTM,jakarta,2012,375000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Fily,2010,1000000.0,Occasion,Grand-Dakar Dakar,400.0
+Aprilia,Scarabeo,2008,220000.0,Occasion,Grand-Dakar Dakar,150.0
+Piaggio,X8,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X8,2012,380000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X8,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,1000cm3,2013,3300000.0,Occasion,Grand-Dakar Dakar,13000.0
+Yamaha,X-city-250,2011,1300000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,640,2005,2500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,SHI,2012,600000.0,Occasion,Grand-Dakar Dakar,4000.0
+Honda,HONDA-JAZZ,2007,1200000.0,Occasion,Grand-Dakar Dakar,5000.0
+Piaggio,1050 Skipper,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Faser,2000,1000000.0,Occasion,Grand-Dakar Dakar,67000.0
+Kymco,ET-125,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,TDM,2003,1300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,QUAD-LTZ-400,2004,1300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,1050,2008,2000000.0,Occasion,Grand-Dakar Dakar,18000.0
+Honda,Pantheon-150cm3,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Leonardo,2009,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,325000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,375000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-city-250,2012,1000000.0,Occasion,Grand-Dakar Dakar,14032.0
+Yamaha,X-city-250,2010,600000.0,Occasion,Grand-Dakar Dakar,44000.0
+Yamaha,X-Max,2011,6500000.0,Occasion,Grand-Dakar Dakar,43000.0
+Triumph,Stree Triple,2012,2200000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2012,140000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2009,320000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2010,3100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z1000,2010,3000000.0,Occasion,Grand-Dakar Dakar,20000.0
+Kawasaki,Z 750,2011,2350000.0,Occasion,Grand-Dakar Dakar,10000.0
+Honda,Sh 300i,2008,1500000.0,Occasion,Grand-Dakar Dakar,16000.0
+Suzuki,GT-450,1999,800000.0,Occasion,Grand-Dakar Dakar,400000.0
+Triumph,1050,2008,3000000.0,Occasion,Grand-Dakar Dakar,20000.0
+Piaggio,X9,2012,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,majesty-250cm3,2004,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Nexus,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Leonardo,2012,450000.0,Occasion,Grand-Dakar Dakar,29000.0
+Piaggio,X8,2009,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2010,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2011,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2010,275000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,jakarta,2012,300000.0,Occasion,Grand-Dakar Dakar,23.0
+Suzuki,650 competition,2008,1100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2010,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,125-R,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Arobase-150,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XT,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2012,4000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,550000.0,Occasion,Grand-Dakar Dakar,50000.0
+Honda,INTEGRA-700,2012,3000000.0,Occasion,Grand-Dakar Dakar,6000.0
+Daelim,125cc,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Booster,2002,900000.0,Occasion,Grand-Dakar Dakar,3500.0
+Honda,600XR,2002,1500000.0,Occasion,Grand-Dakar Dakar,9.0
+Piaggio,1050 Skipper,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Zip,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,YBR,2009,950000.0,Occasion,Grand-Dakar Dakar,16000.0
+Piaggio,MP3,2008,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,gsxr,2006,3500000.0,Occasion,Grand-Dakar Dakar,14400.0
+Honda,HONDA-JAZZ,2012,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2011,350000.0,Occasion,Grand-Dakar Dakar,50.0
+MBK,Stunt,2010,350000.0,Occasion,Grand-Dakar Dakar,89.0
+Honda,Sh 300i,2012,1500000.0,Occasion,Grand-Dakar Dakar,3500.0
+Suzuki,gsxr,2004,1200000.0,Occasion,Grand-Dakar Dakar,50000.0
+Suzuki,gsxr,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,R 100 GS,2012,1000000.0,Occasion,Grand-Dakar Dakar,240.0
+Piaggio,Vespa,2012,375000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Runner,2012,480000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2012,750000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,650 competition,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2006,770000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,Stree Triple,2010,1500000.0,Occasion,Grand-Dakar Dakar,3564.0
+Yamaha,Majesti,2006,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2011,350000.0,Occasion,Grand-Dakar Dakar,140.0
+Yamaha,XC,2011,550000.0,Occasion,Grand-Dakar Dakar,180.0
+Honda,FORESIGNT,2003,850000.0,Occasion,Grand-Dakar Dakar,13000.0
+Kawasaki,ER6-N,2008,2000000.0,Occasion,Grand-Dakar Dakar,5000.0
+Piaggio,Typhoon,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,QUAD-LTZ-400,2012,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,r6,2008,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,450-YFZ,2008,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,450-YFZ,2009,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,yfz-450,2008,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,yfz-450,2009,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,RAPTOR-350,2009,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,RAPTOR-350,2009,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Raptor,2012,2000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z750,2010,2750000.0,Occasion,Grand-Dakar Dakar,4000.0
+Kawasaki,Z1000,2009,2700000.0,Occasion,Grand-Dakar Dakar,9000.0
+Bmw,K1300R,2011,4000000.0,Occasion,Grand-Dakar Dakar,6000.0
+Buell,1125r,2012,3000000.0,Occasion,Grand-Dakar Dakar,2900.0
+Aprilia,Leonardo,2006,750000.0,Occasion,Grand-Dakar Dakar,20.0
+Piaggio,Liberty,2007,370000.0,Occasion,Grand-Dakar Dakar,140.0
+Suzuki,450-LTR,2008,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XTE-600,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XTE-600,2012,1100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2010,2900000.0,Occasion,Grand-Dakar Dakar,2992.0
+KTM,950-ADVENTURE,2005,2800000.0,Occasion,Grand-Dakar Dakar,30749.0
+Yamaha,TTR-250,2003,2500000.0,Occasion,Grand-Dakar Dakar,5350.0
+Yamaha,250-BEAR-TRACKER,2008,2400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,T-Max,2012,2700000.0,Occasion,Grand-Dakar Dakar,3195.0
+Yamaha,450-WRF,2007,2400000.0,Occasion,Grand-Dakar Dakar,14236.0
+Honda,CRF-450-HM,2006,2200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XTE-600,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,600-TTR-BELGARDA,2012,2500000.0,Occasion,Grand-Dakar Dakar,13014.0
+KTM,950-ADVENTURE,2012,2500000.0,Occasion,Grand-Dakar Dakar,31456.0
+Yamaha,RAPTOR-700,2012,3600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,750-DORSO-DURO,2012,3600000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,690-SMCR,2012,2500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,GS1150,2012,3000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,660-TENERE,2012,2300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,750-SHIVER,2012,3300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Husqvarna,sm 610,2012,3300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,RAPTOR-350,2012,2900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,DR-650-DJEBEL,2012,1100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,GS-1200,2012,3650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,650-V-STORM,2012,2500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,TTR-600,2012,2300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Husqvarna,510 SMR,2008,2300000.0,Occasion,Grand-Dakar Dakar,5000.0
+Husqvarna,510 SMR,2010,1800000.0,Occasion,Grand-Dakar Dakar,6500.0
+Piaggio,Liberty,2002,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Booster,2012,150000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Booster,2008,850000.0,Occasion,Grand-Dakar Dakar,100.0
+MBK,Nitro,2009,170000.0,Occasion,Grand-Dakar Dakar,100.0
+Piaggio,MP3,2015,1500000.0,Occasion,Grand-Dakar Dakar,20000.0
+Piaggio,MP3,2015,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Diversion,1998,800000.0,Occasion,Grand-Dakar Dakar,38000.0
+Kymco,Xciting 500 cc,2012,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kymco,Xciting 500cc,2012,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Nitro,2012,100000.0,Occasion,Grand-Dakar Dakar,12000.0
+Cagiva,routuier,2010,475500.0,Occasion,Grand-Dakar Dakar,200.0
+Gilera,Runner,2010,950000.0,Occasion,Grand-Dakar Dakar,40000.0
+Yamaha,TENERE-600,2012,1000000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,DR-650-DJEBEL,2012,150000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2005,975000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,nar,2011,425000.0,Occasion,Grand-Dakar Dakar,5.0
+Kawasaki,Ninja,2004,4800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,cygnus,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Zip,2014,325000.0,Occasion,Grand-Dakar Dakar,400.0
+Suzuki,125 EN,2012,1000000.0,Occasion,Grand-Dakar Dakar,20000.0
+Gilera,GP-800,2012,1800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Stalker-kat,2012,325000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Aerox-Nitro,2014,325000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2014,390000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2015,300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Nexus,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Typoon,2016,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Typoon,2012,400000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Africa Twin,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Stunt,2012,350000.0,Occasion,Grand-Dakar Dakar,6000.0
+MBK,Booster,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Bmw,R 100 GS,1994,800000.0,Occasion,Grand-Dakar Dakar,65000.0
+Piaggio,Beverly,2012,1450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,675000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Africa Twin,1991,1600000.0,Occasion,Grand-Dakar Dakar,53000.0
+Suzuki,125 EN,2010,750000.0,Occasion,Grand-Dakar Dakar,14000.0
+Piaggio,Hexagon,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Hexagon,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,275000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Free,2012,200000.0,Occasion,Grand-Dakar Dakar,12000.0
+KTM,990,2010,7500000.0,Occasion,Grand-Dakar Dakar,4800.0
+Yamaha,TDM,1997,500000.0,Occasion,Grand-Dakar Dakar,41000.0
+Triumph,Triple,2009,1500000.0,Occasion,Grand-Dakar Dakar,6000.0
+Kawasaki,Z750,2009,2500000.0,Occasion,Grand-Dakar Dakar,8000.0
+Kawasaki,Ninja,2008,2800000.0,Occasion,Grand-Dakar Dakar,10000.0
+Honda,Dominator,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Suzuki,Burgman,2012,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Majesti,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,Leonardo,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Triumph,Stree Triple,2012,2700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2012,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,Panthéon,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,Panthéon,2012,1200000.0,Occasion,Grand-Dakar Dakar,12000.0
+Aprilia,ETX,2012,600000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,350000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,125,2010,800000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Liberty,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Panthéon,2012,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2012,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Kawasaki,Z 750,2012,1700000.0,Occasion,Grand-Dakar Dakar,29000.0
+Piaggio,X9,2000,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,X9,2008,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Gilera,Nexus,2008,1700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,XC,2003,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,SYM,2009,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Yamaha,X-Max,2009,1300000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2000,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Majesty,2003,650000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Runner,2001,950000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2001,900000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Beverly,2000,1500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Vespa,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,1050 Skipper,2012,550000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,Runner,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Peugeot,125,2012,500000.0,Occasion,Grand-Dakar Dakar,12000.0
+MBK,Majesty,2012,450000.0,Occasion,Grand-Dakar Dakar,12000.0
+Piaggio,SH,2012,700000.0,Occasion,Grand-Dakar Dakar,12000.0
+Honda,VF,2012,250000.0,Occasion,Grand-Dakar Dakar,12000.0

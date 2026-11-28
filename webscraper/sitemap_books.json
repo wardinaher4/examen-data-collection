@@ -1,0 +1,106 @@
+{
+ "_id": "books_toscrape",
+ "startUrl": [
+  "https://books.toscrape.com/catalogue/page-[1-50].html"
+ ],
+ "selectors": [
+  {
+   "id": "liens",
+   "type": "SelectorLink",
+   "parentSelectors": [
+    "_root"
+   ],
+   "selector": "article.product_pod h3 a",
+   "multiple": true,
+   "delay": 0
+  },
+  {
+   "id": "titre",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "h1",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "prix",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "p.price_color",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "disponibilite",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "p.instock.availability",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "note",
+   "type": "SelectorElementAttribute",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "p.star-rating",
+   "multiple": false,
+   "delay": 0,
+   "extractAttribute": "class"
+  },
+  {
+   "id": "nombre_reviews",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "table.table-striped tr:nth-of-type(7) td",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "description",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "#product_description ~ p",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "categorie",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "ul.breadcrumb li:nth-of-type(3) a",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  },
+  {
+   "id": "tax",
+   "type": "SelectorText",
+   "parentSelectors": [
+    "liens"
+   ],
+   "selector": "table.table-striped tr:nth-of-type(5) td",
+   "multiple": false,
+   "delay": 0,
+   "regex": ""
+  }
+ ]
+}

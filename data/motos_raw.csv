@@ -1,0 +1,1090 @@
+marque,modele,annee,prix,etat,adresse,kilometrage
+Honda,X-ADV,2024,3 700 000 F CFA,Occasion,"Virage, Dakar",1 km
+Honda,SH,2010,450 F CFA,Occasion,"Guédiawaye, Dakar",160 km
+Honda,CBF,2007,1 500 000 F CFA,Occasion,"Parcelles Assainies, Dakar",11000 km
+SYM,125S,2023,620 000 F CFA,Occasion,"Rufisque, Dakar",1200 km
+Yamaha,TMax,2023,4 300 000 F CFA,Occasion,"VDN, Dakar",1 km
+Yamaha,X-Max,2025,800 000 F CFA,Occasion,"Sicap Baobab, Dakar",250 km
+Honda,X-ADV,2021,810 000 F CFA,Occasion,"Cambérène, Dakar",350 km
+KTM,jakarta,2025,220 000 F CFA,Occasion,"VDN, Dakar",6000 km
+Yamaha,Tricker,2025,950 000 F CFA,Neuf,"Sicap Sacré Coeur, Dakar",1 km
+Yamaha,MT,2017,1 800 000 F CFA,Occasion,"Saint-Louis, Saint-Louis",39000 km
+Haouju,Haouju,2024,580 000 F CFA,Occasion,"Médina, Dakar",2777 km
+Suzuki,Address,2023,600 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",200 km
+Yamaha,Tracer,2017,2 150 000 F CFA,Occasion,"Ouest Foire, Dakar",50 km
+Piaggio,Liberty,2022,400 000 F CFA,Occasion,"Mbao, Dakar",
+Honda,XRV Africa Twin,2018,3 900 000 F CFA,Occasion,"Plateau, Dakar",12000 km
+Honda,CB Hornet,2003,1 100 000 F CFA,Occasion,"Almadies, Dakar",20000 km
+Honda,SH,2018,1 350 000 F CFA,Occasion,"Point-E, Dakar",32000 km
+Yamaha,Majesty,2006,300 000 F CFA,Occasion,"Sicap Liberté, Dakar",50000 km
+Yamaha,TMax,2020,3 900 000 F CFA,Occasion,"Ouakam, Dakar",14000 km
+Yamaha,X-Max,2020,1 200 000 F CFA,Neuf,"Yoff, Dakar",10000 km
+Honda,CBF,2014,1 150 000 F CFA,Occasion,"Grand-Dakar, Dakar",55000 km
+Piaggio,Xevo,2012,490 000 F CFA,Occasion,"Parcelles Assainies, Dakar",1 km
+Aprilia,Mojito,2018,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",150 km
+BMW,GS,2019,4 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",20000 km
+BMW,GS,2021,2 500 000 F CFA,Occasion,"Sicap Liberté, Dakar",17000 km
+Ducati,999,2024,7 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",500 km
+BMW,R,2023,4 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",7000 km
+BMW,GS,2023,6 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",2000 km
+BMW,GS,2022,5 500 000 F CFA,Occasion,"Sicap Liberté, Dakar",17000 km
+BMW,F,2020,3 500 000 F CFA,Neuf,"Sicap Liberté, Dakar",4000 km
+Ducati,Scrambler,2017,2 500 000 F CFA,Occasion,"Sicap Liberté, Dakar",13000 km
+BMW,F,2023,4 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",9000 km
+Honda,NSS Forza,2023,3 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",14000 km
+BMW,S,2023,5 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",3000 km
+BMW,GS,2020,5 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",20000 km
+BMW,GS,2020,5 500 000 F CFA,Occasion,"Sicap Liberté, Dakar",17000 km
+BMW,S,2023,5 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",500 km
+BMW,GS,2021,2 500 000 F CFA,Occasion,"Sicap Liberté, Dakar",17000 km
+BMW,S,2023,5 900 000 F CFA,Occasion,"Sicap Liberté, Dakar",3000 km
+Beverly,350i,2016,1 600 000 F CFA,Neuf,"Hann Bel-Air, Dakar",52917 km
+Honda,SH,2016,375 000 F CFA,Occasion,"Sicap Liberté, Dakar",15000 km
+Honda,SH,2023,1 900 000 F CFA,Occasion,"Plateau, Dakar",14000 km
+Honda,PCX,2019,650 000 F CFA,Occasion,"Mbao, Dakar",1 km
+KTM,jakarta,2021,350 000 F CFA,Occasion,"Point-E, Dakar",1000 km
+KTM,SX,2015,1 400 000 F CFA,Occasion,"Guédiawaye, Dakar",1 km
+Yamaha,TMax,2012,2 350 000 F CFA,Occasion,"VDN, Dakar",101000 km
+Yamaha,TMax,2012,2 300 000 F CFA,Occasion,"VDN, Dakar",98000 km
+Yamaha,TMax,2012,2 350 000 F CFA,Occasion,"VDN, Dakar",98000 km
+Piaggio,Liberty,2020,320 000 F CFA,Occasion,"Hann Maristes, Dakar",2533 km
+Peugeot,Tweet,2022,350 000 F CFA,Neuf,"Scat Urbam, Dakar",1000 km
+Kymco,Mxer,2020,400 000 F CFA,Occasion,"Sipres, Dakar",390 km
+Kymco,People,2017,450 000 F CFA,Occasion,"Hann Bel-Air, Dakar",25000 km
+Piaggio,Beverly,2011,400 000 F CFA,Occasion,"Ouest Foire, Dakar",250 km
+Piaggio,Carnaby,2009,550 000 F CFA,Neuf,"Kaolack, Kaolack",51122 km
+Kymco,Xciting,2021,1 800 000 F CFA,Occasion,"Mamelles, Dakar",20000 km
+KTM,SMR,2013,1 850 000 F CFA,Neuf,"Thiaroye, Dakar",21500 km
+KTM,jakarta,2023,350 000 F CFA,Occasion,"Point-E, Dakar",10000 km
+Kymco,Agility,2021,380 000 F CFA,Occasion,"Hann Maristes, Dakar",56586 km
+Kymco,Agility,2019,150 F CFA,Occasion,"Keur Massar, Dakar",150 km
+Triumph,Sprint,2000,1 600 000 F CFA,Occasion,"Sicap Sacré Coeur, Dakar",64000 km
+Suzuki,GSX-F,1994,1 200 000 F CFA,Occasion,"Sicap Sacré Coeur, Dakar",56500 km
+BMW,GS,2015,3 500 000 F CFA,Neuf,"Keur Massar, Dakar",29590 km
+Peugeot,Scoot,2019,750 000 F CFA,Occasion,"Biscuiterie, Dakar",6000 km
+Yamaha,X-Max,2006,700 000 F CFA,Occasion,"Sicap Liberté, Dakar",78000 km
+Suzuki,Burgman,2021,1 300 000 F CFA,Occasion,"Nord Foire, Dakar",63000 km
+Kymco,Xciting,2021,1 900 000 F CFA,Occasion,"Liberté 6 extension, Dakar",5000 km
+Honda,XRV Africa Twin,2018,3 600 000 F CFA,Occasion,"Plateau, Dakar",11900 km
+Yamaha,MT-09-TRACER,2019,2 500 000 F CFA,Neuf,"Golf, Dakar",57000 km
+Yamaha,TMax,2019,2 400 000 F CFA,Occasion,"Golf, Dakar",1 km
+Piaggio,Zip,2018,350 000 F CFA,Occasion,"Plateau, Dakar",15 km
+Honda,NSS Forza,2016,800 000 F CFA,Occasion,"Cambérène, Dakar",500 km
+Yamaha,TMax,2012,1 800 000 F CFA,Occasion,"Pikine Nord, Dakar",83000 km
+Yamaha,MT,2018,2 500 000 F CFA,Neuf,"Saint-Louis, Saint-Louis",37000 km
+Yamaha,TMax,2021,4 500 000 F CFA,Occasion,"Hann Maristes, Dakar",23000 km
+Suzuki,UC-Epicuro,2022,350 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",20000 km
+Kymco,Dink,2017,175 000 F CFA,Occasion,"Guédiawaye, Dakar",150000 km
+Kawasaki,Ninja,2018,1 500 000 F CFA,Occasion,"Hann Maristes, Dakar",1 km
+Honda,CB,2021,3 500 000 F CFA,Occasion,"Parcelles Assainies, Dakar",9000 km
+Piaggio,Beverly,2018,14 000 000 F CFA,Occasion,"Guédiawaye, Dakar",1 km
+Yamaha,X-Max,2020,600 000 F CFA,Occasion,"Keur Massar, Dakar",1 km
+Yamaha,X-Max,2020,1 600 000 F CFA,Neuf,"Mamelles, Dakar",11000 km
+Piaggio,Beverly,2018,1 500 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",1 km
+Yamaha,TMax,2008,1 400 000 F CFA,Occasion,"Guédiawaye, Dakar",1 km
+Yamaha,X-Max,2018,1 600 000 F CFA,Occasion,"Liberté 6 extension, Dakar",1 km
+Piaggio,Liberty,2010,330 000 F CFA,Occasion,"Cité Keur gorgui, Dakar",121000 km
+Piaggio,Xevo,2017,450 000 F CFA,Occasion,"Guédiawaye, Dakar",300 km
+Honda,SH,2012,550 000 F CFA,Occasion,"Ouakam, Dakar",98000 km
+KTM,Super Adventure,2021,4 300 000 F CFA,Occasion,"Hann Maristes, Dakar",20000 km
+Yamaha,DT,2011,390 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",28000 km
+Yamaha,X-City,2021,700 F CFA,Occasion,"Mbacke, Diourbel",5000 km
+Beverly,350i,2016,250 000 F CFA,Occasion,"Yeumbeul Nord, Dakar",23789 km
+Yamaha,X-Max,2016,1 000 000 F CFA,Occasion,"Sicap Dieuppeul, Dakar",42000 km
+Piaggio,Zip,2017,280 000 F CFA,Occasion,"Ziguinchor, Ziguinchor",250 km
+Yamaha,X-Max,2019,1 200 000 F CFA,Occasion,"Amitié, Dakar",1 km
+Honda,SH,2015,480 000 F CFA,Occasion,"Rufisque, Dakar",1111 km
+BMW,GS,2015,3 500 000 F CFA,Occasion,"Cité Avion, Dakar",29000 km
+Honda,SH,2016,700 000 F CFA,Occasion,"Tivaouane Peulh, Dakar",23027 km
+Piaggio,Liberty,2018,600 000 F CFA,Occasion,"Grand-Yoff, Dakar",1 km
+Aprilia,Moto,2005,650 000 F CFA,Occasion,"Patte d'oie, Dakar",1500 km
+Kymco,Scout,2010,650 000 F CFA,Occasion,"Thiès, Thiès",10000 km
+Yamaha,MT,2021,1 730 000 F CFA,Occasion,"Fann, Dakar",1 km
+Honda,CB,2021,2 200 000 F CFA,Occasion,"Fann, Dakar",4900 km
+KTM,Duke,2022,2 850 000 F CFA,Occasion,"Fann, Dakar",2000 km
+Honda,SH,2020,550 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",167 km
+Honda,PCX,2018,1 100 000 F CFA,Occasion,"Plateau, Dakar",30000 km
+Honda,CB,2018,2 000 000 F CFA,Occasion,"Cité Keur gorgui, Dakar",39000 km
+Kawasaki,Versys,2021,2 700 000 F CFA,Occasion,"Almadies, Dakar",1 km
+Yamaha,X-Max,2006,700 000 F CFA,Occasion,"Zone Industrielle, Dakar",1 km
+Aprilia,RS,2005,250 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",1 km
+Gilera,runner fx,2021,350 000 F CFA,Neuf,"Mermoz Sacré-Coeur, Dakar",120 km
+Piaggio,NRG,2020,300 000 F CFA,Neuf,"Mermoz Sacré-Coeur, Dakar",120 km
+Piaggio,runner,2018,1 100 000 F CFA,Occasion,"Almadies, Dakar",30000 km
+Honda,CB,2022,1 350 000 F CFA,Occasion,"Fann, Dakar",1700 km
+Honda,CB,2021,2 200 000 F CFA,Occasion,"Fann, Dakar",4900 km
+BMW,GS,2022,4 500 000 F CFA,Occasion,"Fann, Dakar",3000 km
+Piaggio,GT,2017,1 000 000 F CFA,Occasion,"Sicap Dieuppeul, Dakar",7000 km
+Piaggio,Beverly,2016,550 000 F CFA,Occasion,"Guédiawaye, Dakar",1 km
+Piaggio,Zip,2019,340 000 F CFA,Occasion,"Plateau, Dakar",3400 km
+Piaggio,Liberty,2020,500 000 F CFA,Occasion,"Parcelles Assainies, Dakar",1 km
+Yamaha,MT,2022,2 200 000 F CFA,Neuf,"Almadies, Dakar",1 km
+Beverly,350i,2019,1 650 000 F CFA,Occasion,"Liberté 6, Dakar",1 km
+Honda,SH,2019,750 000 F CFA,Occasion,"Rufisque, Dakar",1 km
+Honda,SH,2021,2 500 000 F CFA,Occasion,"Parcelles Assainies, Dakar",16000 km
+Yamaha,X-Max,2022,2 500 000 F CFA,Neuf,"Parcelles Assainies, Dakar",1 km
+Honda,SH,2021,3 850 000 F CFA,Neuf,"Parcelles Assainies, Dakar",1 km
+Yamaha,YBR,2021,1 600 000 F CFA,Occasion,"Liberté 6 extension, Dakar",1 km
+BMW,R,2022,8 500 000 F CFA,Neuf,"Sicap Dieuppeul, Dakar",1 km
+Honda,SH,2008,450 000 F CFA,Occasion,"Malika, Dakar",
+Yamaha,MT-09-TRACER,2021,1 730 000 F CFA,Occasion,"Fann, Dakar",1 km
+Yamaha,MT,2020,2 680 000 F CFA,Occasion,"Fann, Dakar",5000 km
+KTM,Duke,2022,2 850 000 F CFA,Occasion,"Fann, Dakar",2000 km
+Kawasaki,Brute Force,2018,2 290 000 F CFA,Occasion,"Ouakam, Dakar",27000 km
+Suzuki,RG,2000,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",1 km
+Piaggio,Liberty,2017,220 000 F CFA,Occasion,"Sicap Dieuppeul, Dakar",1 km
+Bajaj,CT125,2022,675 000 F CFA,Neuf,"Hlm, Dakar",1 km
+Kymco,bw,2017,350 000 F CFA,Neuf,"Guédiawaye, Dakar",1 km
+Haouju,Haouju,2019,250 000 F CFA,Occasion,"Fann, Dakar",1 km
+BMW,G,2018,5 750 000 F CFA,Occasion,"Plateau, Dakar",18 km
+Yamaha,CX300,2017,5 500 000 F CFA,Occasion,"Parcelles Assainies, Dakar",1 km
+Piaggio,Bravo,2016,250 000 F CFA,Occasion,"Ouakam, Dakar",1 km
+Piaggio,X9,2015,70 000 F CFA,Occasion,"Bargny, Dakar",5 km
+Suzuki,TL,2019,2 500 000 F CFA,Occasion,"Plateau, Dakar",24 km
+Cagiva,cayon,2021,180 000 F CFA,Occasion,"Malika, Dakar",1 km
+Yamaha,NMAX,2012,450 000 F CFA,Occasion,"Hann Maristes, Dakar",160 km
+Yamaha,X-Max,2015,700 000 F CFA,Occasion,"Nord Foire, Dakar",1 km
+BMW,GS,2020,6 000 000 F CFA,Occasion,"Plateau, Dakar",20 km
+Honda,FJS Silver Wing,2019,1 300 000 F CFA,Occasion,"Almadies, Dakar",1 km
+Honda,PS,2012,380 000 F CFA,Occasion,"Yoff, Dakar",125 km
+Honda,CB,2019,625 000 F CFA,Occasion,"Cambérène, Dakar",1 km
+Yamaha,GT,2009,290 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",50 km
+Honda,SH,2008,500 000 F CFA,Occasion,"Malika, Dakar",40000 km
+Honda,CB,2018,250 000 F CFA,Occasion,"Mamelles, Dakar",35000 km
+Yamaha,Tracer,2018,2 500 000 F CFA,Occasion,"Almadies, Dakar",1 km
+Honda,AFS Wave,2021,2 200 000 F CFA,Occasion,"Parcelles Assainies, Dakar",3700 km
+Yamaha,yamaha-fazer-600,2020,3 000 000 F CFA,Occasion,"Parcelles Assainies, Dakar",6000 km
+BMW,GS,2021,3 500 000 F CFA,Occasion,"Mbour, Thiès",11000 km
+Honda,SH,2020,320 000 F CFA,Occasion,"Nord Foire, Dakar",125 km
+BMW,C,2017,3 400 000 F CFA,Occasion,"Cité Avion, Dakar",27000 km
+Piaggio,Gilera,2009,550 000 F CFA,Occasion,"Gibraltar, Dakar",
+Yamaha,NMAX,2017,950 000 F CFA,Occasion,"Plateau, Dakar",1 km
+BMW,F,2019,2 700 000 F CFA,Occasion,"Hann Maristes, Dakar",11101 km
+Yamaha,GRIZZLY-550,2008,3 380 000 F CFA,Occasion,"Mbour, Thiès",15000 km
+Kymco,Dink,2007,375 000 F CFA,Neuf,"Pikine Nord, Dakar",1 km
+Kymco,Dink,2022,475 000 F CFA,Neuf,"Pikine Nord, Dakar",1 km
+Honda,XL Transalp,1995,1 400 000 F CFA,Occasion,"Grand-Yoff, Dakar",77160 km
+Yamaha,Tracer,2020,2 500 000 F CFA,Occasion,"Tivaouane Peulh, Dakar",45000 km
+Honda,CBR,2017,1 500 000 F CFA,Occasion,"VDN, Dakar",1 km
+Piaggio,NRG,2019,250 000 F CFA,Occasion,"Hann Bel-Air, Dakar",1 km
+Honda,SH,2000,450 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",47304 km
+Honda,FES Pantheon,2006,300 000 F CFA,Occasion,"Médina, Dakar",1 km
+KTM,jakarta,2022,400 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",580 km
+Yamaha,T-Max,2021,NC,Occasion,"Hlm, Dakar",
+Honda,X-ADV,2022,NC,Occasion,"Hlm, Dakar",
+Honda,X-ADV,2020,3 500 000 F CFA,Occasion,"Plateau, Dakar",19000 km
+Honda,SH,2010,600 000 F CFA,Occasion,"Plateau, Dakar",1 km
+Yamaha,Iron,2016,2 750 000 F CFA,Occasion,"Hann Maristes, Dakar",1 km
+Piaggio,Beverly,2020,1 400 000 F CFA,Occasion,"Liberté 6, Dakar",1 km
+Yamaha,Majesty,2006,750 000 F CFA,Occasion,"Nord Foire, Dakar",49000 km
+Yamaha,X-Max,2020,1 600 000 F CFA,Occasion,"Liberté 6, Dakar",1 km
+Piaggio,Vespa,2020,550 000 F CFA,Occasion,"Mbao, Dakar",1 km
+Honda,NSS Forza,2020,1 700 000 F CFA,Occasion,"Pikine Ouest, Dakar",29150 km
+Yamaha,X-Max,2012,700 000 F CFA,Occasion,"Thiès, Thiès",1 km
+BMW,R1150,2006,1 850 000 F CFA,Occasion,"Yoff, Dakar",1 km
+Yamaha,X-Max,2019,1 100 000 F CFA,Occasion,"Liberté 6, Dakar",1 km
+Kawasaki,KLR-650,2019,1 850 000 F CFA,Occasion,"Almadies, Dakar",1 km
+Piaggio,Carnaby,2008,350 000 F CFA,Occasion,"Mbour, Thiès",1 km
+Piaggio,Beverly,2015,1 200 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",32000 km
+Piaggio,Gilera,2019,790 000 F CFA,Occasion,"Hann Maristes, Dakar",
+Vespa,LML,2009,800 000 F CFA,Occasion,"Patte d'oie, Dakar",1 km
+KTM,RC,2008,550 000 F CFA,Occasion,"Ouakam, Dakar",8000 km
+Honda,X-ADV,2019,3 800 000 F CFA,Occasion,"Yoff, Dakar",1 km
+Honda,XRV Africa Twin,2020,5 500 000 F CFA,Occasion,"Plateau, Dakar",1 km
+Yamaha,X-Max,2010,520 000 F CFA,Occasion,"Médina, Dakar",
+Piaggio,Free,2008,350 000 F CFA,Occasion,"Plateau, Dakar",25000 km
+Honda,XRV Africa Twin,2018,3 250 000 F CFA,Occasion,"Sicap Foire, Dakar",1 km
+Vespa,LX,2017,325 000 F CFA,Occasion,"Pikine Nord, Dakar",1 km
+BMW,GS,2014,2 700 000 F CFA,Occasion,"Hann Bel-Air, Dakar",68000 km
+Yamaha,XT 600,2016,1 400 000 F CFA,Occasion,"Ouakam, Dakar",1 km
+Honda,X-ADV,2019,3 800 000 F CFA,Occasion,"Yoff, Dakar",1 km
+Yamaha,X-Max,2014,650 000 F CFA,Occasion,"Fatick, Fatick",32000 km
+Honda,SH,2016,850 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",
+Yamaha,FZ,2011,700 000 F CFA,Occasion,"Plateau, Dakar",40000 km
+Honda,SH,2012,350 000 F CFA,Occasion,"Mamelles, Dakar",
+Piaggio,Liberty,2016,190 000 F CFA,Occasion,"Liberté 6, Dakar",
+Malaguty,XSM,2018,380 000 F CFA,Occasion,"Point-E, Dakar",
+Kymco,kymco-like,2008,450 000 F CFA,Occasion,"Pikine Ouest, Dakar",53761 km
+Piaggio,Liberty,2012,450 000 F CFA,Occasion,"Malika, Dakar",
+Honda,CBR,2006,1 600 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",15000 km
+Dirt,bike 145cc,2018,500 000 F CFA,Occasion,"Saly Portudal, Thiès",
+Yamaha,Niken,2021,5 000 000 F CFA,Occasion,"Almadies, Dakar",3000 km
+Yamaha,X-City,2012,800 000 F CFA,Occasion,"Mbao, Dakar",
+Honda,SH,2008,680 000 F CFA,Occasion,"Diamaguene Sicap Mbao, Dakar",65437 km
+CF,Moto TERRALANDER 625,2010,3 500 000 F CFA,Occasion,"Rufisque, Dakar",
+Honda,AFS Wave,2010,380 000 F CFA,Occasion,"Sicap Liberté, Dakar",
+Suzuki,Address,2010,700 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",180 km
+BMW,GS,2013,2 400 000 F CFA,Occasion,"Hann Maristes, Dakar",60000 km
+Piaggio,Zip,2018,200 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",
+Honda,CB Hornet,2014,1 200 000 F CFA,Occasion,"Dalifort, Dakar",
+Ducati,Scrambler,2018,NC,Occasion,"Hlm, Dakar",20000 km
+Honda,CBR,2018,2 000 000 F CFA,Occasion,"Mamelles, Dakar",
+KTM,jakarta,2020,390 000 F CFA,Neuf,"Pikine Nord, Dakar",10000 km
+Kymco,Grand Dink,2006,450 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",200 km
+Keeway,cityblade,2021,480 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",2000 km
+Yamaha,X-Max,2020,2 000 000 F CFA,Occasion,"Plateau, Dakar",23000 km
+SYM,125S,2013,400 000 F CFA,Occasion,"Grand-Yoff, Dakar",
+Suzuki,Burgman,2007,500 000 F CFA,Occasion,"Keur Massar, Dakar",200000 km
+Harley,Davidson XG750,2015,4 000 000 F CFA,Occasion,"Sicap Sacré Coeur, Dakar",
+Suzuki,Burgman,2019,1 800 000 F CFA,Occasion,"Hann Maristes, Dakar",25000 km
+BMW,GS,2015,3 200 000 F CFA,Occasion,"Hann Maristes, Dakar",30000 km
+BMW,GS,2019,3 500 000 F CFA,Occasion,"Sicap Foire, Dakar",
+Piaggio,Fly,2008,NC,Neuf,"Hlm, Dakar",
+Yamaha,TMax,2008,NC,Neuf,"Hlm, Dakar",
+Honda,NSS Forza,2021,NC,Neuf,"Hlm, Dakar",
+Honda,X-ADV,2017,NC,Neuf,"Hlm, Dakar",
+Yamaha,MT,2021,NC,Neuf,"Hlm, Dakar",
+BMW,R,2021,NC,Neuf,"Hlm, Dakar",
+Honda,X-ADV,2020,NC,Neuf,"Hlm, Dakar",
+Honda,XRV Africa Twin,2021,NC,Neuf,"Hlm, Dakar",
+BMW,GS,2020,NC,Neuf,"Hlm, Dakar",
+BMW,GS,2021,NC,Neuf,"Hlm, Dakar",
+Honda,XRV Africa Twin,2021,NC,Neuf,"Hlm, Dakar",
+Yamaha,Majesty,2012,430 000 F CFA,Occasion,"Gibraltar, Dakar",
+Piaggio,X9,2014,650 000 F CFA,Occasion,"Almadies, Dakar",
+Suzuki,Address,2012,275 000 F CFA,Occasion,"Yoff, Dakar",
+Honda,CTX,2016,750 000 F CFA,Occasion,"Liberté 6, Dakar",
+Piaggio,Liberty,2011,190 000 F CFA,Occasion,"Hlm, Dakar",
+Peugeot,Speedfight,2016,300 000 F CFA,Occasion,"Ngor, Dakar",
+Honda,XRV Africa Twin,2019,4 000 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",
+BMW,GS,2014,2 700 000 F CFA,Occasion,"Hann Bel-Air, Dakar",
+BMW,GS,2018,4 000 000 F CFA,Occasion,"Parcelles Assainies, Dakar",
+Suzuki,Burgman,2019,1 500 000 F CFA,Occasion,"VDN, Dakar",
+Piaggio,Beverly,2016,550 000 F CFA,Occasion,"Grand-Yoff, Dakar",
+Vespa,S,2014,600 000 F CFA,Occasion,"Point-E, Dakar",
+Piaggio,Fly,2005,1 000 000 F CFA,Occasion,"Almadies, Dakar",
+Vespa,ET4,2015,500 000 F CFA,Occasion,"Diamaguene Sicap Mbao, Dakar",
+Piaggio,Fly,2018,380 000 F CFA,Occasion,"Médina, Dakar",
+Honda,CRF,2016,NC,Occasion,"Guédiawaye, Dakar",
+BMW,GS,2020,6 000 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",
+BMW,GS,2021,8 000 000 F CFA,Occasion,"Dieuppeul Derklé, Dakar",
+Suzuki,SV,2020,750 000 F CFA,Occasion,"Mboro, Thiès",
+Honda,PCX,2012,7 000 000 F CFA,Occasion,"Hlm, Dakar",
+Piaggio,MP3,2007,650 000 F CFA,Occasion,"Parcelles Assainies, Dakar",
+Piaggio,Beverly,2021,1 100 000 F CFA,Occasion,"Almadies, Dakar",
+Piaggio,Beverly,2016,350 000 F CFA,Occasion,"Amitié, Dakar",
+MBK,Stunt,2021,400 000 F CFA,Occasion,"Médina, Dakar",
+Honda,SH,2015,700 000 F CFA,Occasion,"Fann, Dakar",
+BMW,C,2016,90 000 F CFA,Occasion,"Mermoz Sacré-Coeur, Dakar",
+Honda,SH,2015,900 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",
+Yamaha,X-Enter,2013,520 000 F CFA,Occasion,"Gueule-Tapée, Fass, Colobane, Dakar",
+Kawasaki,Z750,2018,450 000 F CFA,Occasion,"Nord Foire, Dakar",
+Yamaha,Majesty,2012,480 000 F CFA,Occasion,"Pikine Nord, Dakar",
+Kymco,Agility,2021,450 000 F CFA,Occasion,"Pikine Nord, Dakar",
+Honda,FJS Silver Wing,2009,400 000 F CFA,Occasion,"Sicap Sacré Coeur, Dakar",
+Honda,CB,2021,3 500 000 F CFA,Occasion,"Sicap Foire, Dakar",
+BMW,GS,2015,2 300 000 F CFA,Occasion,"Mamelles, Dakar",45 km
+Yamaha,Aerox,2019,NC,Occasion,"Hann Bel-Air, Dakar",
+Peugeot,103,2016,160 000 F CFA,Occasion,"Guédiawaye, Dakar",
+KTM,690,2007,1 500 000 F CFA,Occasion,"Hann Bel-Air, Dakar",
+Peugeot,103,2022,1 550 000 F CFA,Occasion,"Grand-Yoff, Dakar",
+Yamaha,MT,2018,2 500 000 F CFA,Occasion,"Médina, Dakar",
+Honda,SH,2016,600 000 F CFA,Occasion,"Yoff, Dakar",
+Yamaha,MT,2020,2 500 000 F CFA,Occasion,"Hlm, Dakar",
+Suzuki,Burgman,2002,380 000 F CFA,Occasion,"Pout, Thiès",100000 km
+Aprilia,SR,2010,265 000 F CFA,Occasion,"Guédiawaye, Dakar",
+BMW,GS,2018,3 300 000 F CFA,Occasion,"Ngor, Dakar",23200 km
+Piaggio,Bravo,2022,NC,Occasion,"Ouakam, Dakar",
+Kymco,Like,2015,475 000 F CFA,Occasion,"Pikine Nord, Dakar",6017 km
+Kymco,Agility-125,2021,450 000 F CFA,Occasion,"Pikine Nord, Dakar",
+Kymco,People,2016,475 000 F CFA,Occasion,"Pikine Nord, Dakar",
+Yamaha,Majesty,2016,480 000 F CFA,Occasion,"Pikine Nord, Dakar",
+BMW,GS,2020,3 000 000 F CFA,Neuf,"Mbao, Dakar",58 km
+BMW,R,2004,3 000 000 F CFA,Occasion,"Sicap Sacré Coeur, Dakar",
+Aprilia,Runner,2016,375 000 F CFA,Occasion,"Pikine Ouest, Dakar",120 km
+Piaggio,Beverly,2016,695 000 F CFA,Occasion,"Pikine Ouest, Dakar",
+BMW,G,2020,NC,Neuf,"Point-E, Dakar",
+BMW,G,2020,5 000 000 F CFA,Neuf,"Point-E, Dakar",
+Yamaha,TMax,2017,NC,Neuf,"Point-E, Dakar",
+Honda,XRV Africa Twin,2021,NC,Neuf,"Point-E, Dakar",
+Kawasaki,Versys,2019,NC,Neuf,"Point-E, Dakar",
+Aprilia,SR,2017,280 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,850,2001,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",29134 km
+Bmw,K75,2019,NC,Occasion,"Grand-Dakar, Dakar",452125 km
+Piaggio,NRG-DD,2018,270 000 F CFA,Occasion,"Grand-Dakar, Dakar",1700 km
+Honda,sh-150,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,sh-150,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,HONDA-JAZZ,2008,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,FMX-650,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,kymco-like,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2004,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,sh-150,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z1000,2017,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Stalker-kat,2017,230 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,2004,275 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,280 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,HS,2005,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,690,2007,1 450 000 F CFA,Occasion,"Grand-Dakar, Dakar",21500 km
+KTM,690,2007,1 450 000 F CFA,Occasion,"Grand-Dakar, Dakar",21500 km
+KTM,690,2007,1 450 000 F CFA,Occasion,"Grand-Dakar, Dakar",21500 km
+Yamaha,TDM,2001,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Aprilia,Leonardo,0,220 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,220 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,1000cm3,2010,140 000 F CFA,Occasion,"Grand-Dakar, Dakar",50 km
+Piaggio,MP3,0,1 250 000 F CFA,Occasion,"Grand-Dakar, Dakar",52000 km
+Ducati,Hypermotard-796,2011,1 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",20387 km
+KTM,450-exc,2006,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,2010,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",38000 km
+KTM,450-exc,2006,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,NRG,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",200 km
+Kawasaki,Z800,2013,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,FZ-750-GENESIS,1990,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",78350 km
+Piaggio,Lyberty-125-cc,2007,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",57700 km
+Suzuki,GSF-650-Bandit,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Honda,750-INTEGRA-HONDA-2015,2015,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",14600 km
+Daelim,125cc,2014,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,FZ750-GENESIS,1990,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",76510 km
+Suzuki,Bourgoumane,2018,975 000 F CFA,Occasion,"Grand-Dakar, Dakar",950 km
+Piaggio,NRG,2016,175 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesty-400,2015,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",180 km
+Yamaha,MT-09-TRACER,2017,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Piaggio,Liberty,2017,270 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2010,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",90 km
+Piaggio,Liberty,2017,270 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,JAZZ,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",37000 km
+Honda,JAZZ,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",37000 km
+Yamaha,Bruin-250,2010,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,PIAGGIO,0,NC,Occasion,"Grand-Dakar, Dakar",
+Peugeot,2007,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,SHI,2010,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",2010 km
+Bmw,Gs650,2001,1 508 700 F CFA,Occasion,"Grand-Dakar, Dakar",35000 km
+Bmw,YDSDJ5,2009,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Suzuki,Bourgoumane,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,0,430 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,380 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z 750,0,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",44700 km
+Honda,Africa Twin,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",71000 km
+Piaggio,Typoon,0,160 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Ybr-125,0,NC,Occasion,"Grand-Dakar, Dakar",
+Suzuki,gsxr,2011,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",40000 km
+Ducati,848-Evo,2011,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",18000 km
+Yamaha,Ybr-125,0,NC,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,ER6-N,2017,1 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2010,380 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Yamaha,T-Max,2010,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",23000 km
+Honda,INTEGRA-700,2016,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2014,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",13000 km
+Honda,INTEGRA-700,2015,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,240 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,640,2007,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,690-SMCR,2013,1 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",14000 km
+Yamaha,RAPTOR-700,2014,3 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750r,2014,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",7000 km
+Piaggio,Beverly,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,600-hornet,2005,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750,2011,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Aerox-Nitro,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750r,2014,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Piaggio,Beverly,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750r,2014,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",7000 km
+Yamaha,majesty-250cm3,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750,2012,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,Hayabusa,2010,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2010,390 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,125-EXC,2017,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",6800 km
+KTM,125-EXC,2015,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",6400 km
+KTM,125-EXC,2015,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",6400 km
+KTM,125-EXC,2015,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",6400 km
+Kawasaki,Z800,2016,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,ER6-N,2015,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Agility-125,2012,NC,Occasion,"Grand-Dakar, Dakar",35000 km
+Piaggio,ET300,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,SV650,2012,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",83800 km
+Suzuki,SV650,2012,NC,Occasion,"Grand-Dakar, Dakar",
+Suzuki,SV650,2012,850 000 F CFA,Occasion,"Grand-Dakar, Dakar",83800 km
+Piaggio,150-SUPER,0,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,SH,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-Max,0,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,SH,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,SHI,2016,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Honda,FORZA,0,850 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X8,0,295 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,FORZA,0,495 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,FORZA,0,595 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Bazooka-400,0,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,BMW-F650,0,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Xciting-250,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Downtown,2015,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,BMW-F650,2010,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",34000 km
+Yamaha,Raptor-750,2013,4 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Ducati,Multistrada-1000-DS,2007,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",6000 km
+Bmw,BMW,2015,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",19000 km
+Piaggio,MP3,2014,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",33000 km
+MBK,Rocket,0,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Typoon,0,165 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,Vivacity,0,110 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,165 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,MBK-OVETO,0,115 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,135 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,265 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Booster,0,140 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Agility-125,0,125 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Typoon,0,165 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,160 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2016,390 000 F CFA,Occasion,"Grand-Dakar, Dakar",32000 km
+MBK,Rocket,0,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Zip,0,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Zip,0,135 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,FC,0,135 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,furious-competition,2015,170 000 F CFA,Occasion,"Grand-Dakar, Dakar",33100 km
+Piaggio,MP3,2012,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",28000 km
+Piaggio,NRG,0,135 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,NRG,0,135 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,A45A,2017,175 000 F CFA,Occasion,"Grand-Dakar, Dakar",500 km
+Piaggio,X9,0,290 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,FC,0,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Customized,0,165 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,650cc,0,125 000 F CFA,Occasion,"Grand-Dakar, Dakar",23600 km
+Suzuki,AX100,2015,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,R1,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",55000 km
+Triumph,Daytona-675,2006,1 550 000 F CFA,Occasion,"Grand-Dakar, Dakar",21708 km
+Honda,Transalp,1996,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",70000 km
+Kawasaki,Z1000,2013,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",75000 km
+Yamaha,R1,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,F700GS,2013,2 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Triumph,Daytona-675,2012,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",15000 km
+Yamaha,Panthéon,0,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-Max,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2004,240 000 F CFA,Occasion,"Grand-Dakar, Dakar",11000 km
+Honda,SH-125-ou-150,2007,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesty-400,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesty-400,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2007,110 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,fz16,2012,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",8000 km
+Piaggio,Beverly,2002,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",51250 km
+Piaggio,X9,2003,475 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2010,NC,Occasion,"Grand-Dakar, Dakar",
+Triumph,Stree Triple,2015,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Ducati,620-multistrada,2005,1 650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,450,2007,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2013,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,swing-150,2012,375 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,150-SUPER,2012,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",33000 km
+Beta,400-rr,2016,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XTZ-750,1995,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",65000 km
+Beta,400-rr,2016,NC,Occasion,"Grand-Dakar, Dakar",1 km
+Yamaha,yamaha-fazer-600,2002,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,2011,585 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Yamaha,350-CM3,0,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,2011,585 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Peugeot,peu,2000,110 000 F CFA,Occasion,"Grand-Dakar, Dakar",150 km
+Piaggio,Liberty,2007,280 000 F CFA,Occasion,"Grand-Dakar, Dakar",140 km
+Yamaha,Ybr-125,2009,850 000 F CFA,Occasion,"Grand-Dakar, Dakar",16000 km
+KTM,jakarta,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,HONDA-CBR-1OOO,2013,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",2500 km
+Bmw,K75,1989,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",100000 km
+Triumph,Stree Triple,0,1 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,650-dr,1999,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Yamaha,YBR,2009,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",16000 km
+Piaggio,Nrj,0,NC,Occasion,"Grand-Dakar, Dakar",4000 km
+Piaggio,MP3,2013,NC,Occasion,"Grand-Dakar, Dakar",7900 km Manuelle Diesel
+Yamaha,1000cm3,0,NC,Occasion,"Grand-Dakar, Dakar",Manuelle Essence
+Suzuki,450-LTR,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2007,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",90000 km Manuelle Diesel
+Yamaha,YZF-r6-600,2008,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",37300 km
+Honda,Transalp,2007,1 970 000 F CFA,Occasion,"Grand-Dakar, Dakar",120000 km Manuelle Diesel
+Triumph,1050,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",11000 km
+Kymco,People-S,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,150,0,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,peu,2015,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,x,0,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,SH,0,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,autre,2004,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",145000 km
+Bmw,S1000,0,4 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2000,325 000 F CFA,Occasion,"Grand-Dakar, Dakar",24100 km
+Suzuki,gsxr,2006,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,skylinner,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Zip,0,NC,Occasion,"Grand-Dakar, Dakar",
+KTM,Ktm-690,0,1 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",15000 km
+Yamaha,polaris,2003,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",40000 km
+Kawasaki,ER6-N,2014,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",6400 km
+Bmw,C-600-Sport,2014,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",20146 km
+KTM,950-ADVENTURE,2007,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Yamaha,majesty-250cm3,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z 750,2010,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",10700 km
+Kawasaki,Ninja,2012,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Honda,honda,0,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,950-ADVENTURE,2010,1 550 000 F CFA,Occasion,"Grand-Dakar, Dakar",1750 km
+Yamaha,V-Max,2014,6 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",9700 km
+Kawasaki,KLX-450-R,2011,2 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,240 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2013,NC,Occasion,"Grand-Dakar, Dakar",57856 km
+Piaggio,MP3,2013,NC,Occasion,"Grand-Dakar, Dakar",57678 km
+Yamaha,XT600,0,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,GS-1200,2010,3 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",60000 km
+Triumph,Tiger-1050,2011,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",31000 km
+Triumph,Tiger-1050,2011,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",31000 km
+Aprilia,Leonardo,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",36000 km
+Honda,FORESIGNT,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Yamaha,1000cm3,2012,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Quad-grizzly-300,2012,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo,0,NC,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo-250,2010,NC,Occasion,"Grand-Dakar, Dakar",16000 km
+KTM,jakarta,2014,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",150 km
+Honda,sh-150,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,ROUTIERE,2013,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,BMW-F650,2014,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",2000 km
+Piaggio,X9,2009,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,450KXF,2015,NC,Occasion,"Grand-Dakar, Dakar",50000 km
+Piaggio,Free,0,175 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,K75,1996,875 000 F CFA,Occasion,"Grand-Dakar, Dakar",37000 km
+Yamaha,X-city-250,2013,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Booster,0,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,GP-800,2013,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo,2014,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo,2014,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo,2013,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,500,2013,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo,2013,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,500,2014,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,690-SMCR,2008,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Piaggio,X10,2013,780 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Piaggio,X10,2014,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",8000 km
+Yamaha,majesty-250cm3,2004,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",94000 km
+Suzuki,650 competition,2010,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Piaggio,MP3,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Raptor,2006,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",12600 km
+Yamaha,r6,2012,2 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",3500 km
+Aprilia,Scarabeo,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,ET,2005,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2006,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,299 900 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,299 900 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,RAPTOR-350,2010,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",2700 km
+Yamaha,RAPTOR-700,2013,1 850 000 F CFA,Occasion,"Grand-Dakar, Dakar",4660 km
+Honda,SH-125-ou-150,2012,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Hyosung,hy150,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,sh-150,2012,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",70000 km
+KTM,jakarta,0,NC,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750,2008,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",35000 km
+Kawasaki,Z 750,2008,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",35000 km
+Kawasaki,Z750,2008,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",35000 km
+Yamaha,XTE-600,2000,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",28850 km
+Kawasaki,Z750,2013,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,1000cm3,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,SV-1000-S,2007,3 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,honda,2010,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,2006,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",36000 km
+Honda,z-650,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,650cc,1997,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",43000 km
+Aprilia,650cc,1997,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",43000 km
+Aprilia,650cc,1997,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",43000 km
+Aprilia,Scarabeo,2006,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Cagiva,cayon,0,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,2018 QUAD-250-GRIZZLY,0,1 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Agility-125,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,r6,0,1 400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Leonardo-250cm3,0,380 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,DR-400-SM,2006,1 450 000 F CFA,Occasion,"Grand-Dakar, Dakar",6500 km
+Yamaha,FZ1,2011,2 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Yamaha,FZ1,2009,2 750 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Yamaha,FZ1,2011,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Yamaha,FZ1,2011,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Piaggio,X9,2007,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",8 km
+Honda,sh-150,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,2018 QUAD-250-GRIZZLY,0,1 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,booster--hors-serie,0,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,TTR-600,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X8,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,NRG,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,DR,2007,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,4UN-TRX-850,1998,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",70000 km
+Yamaha,majesty-250cm3,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",24000 km
+Piaggio,X9,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",32000 km
+Bmw,S1000,0,6 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,NC,Occasion,"Grand-Dakar, Dakar",
+Bmw,BMW-F650,2010,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,RAPTOR-700,2006,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",4500 km
+Piaggio,MP3,2011,2 400 000 F CFA,Occasion,"Grand-Dakar, Dakar",4000 km
+Yamaha,majesty-250cm3,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,ATLANTIK,2005,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Yamaha,T-Max,2010,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Yamaha,Quad-grizzly-300,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2007,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Honda,Transalp,2006,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,FORZA-Z,2008,1 234 567 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,FORZA,2007,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",39500 km
+KTM,autre,0,NC,Occasion,"Grand-Dakar, Dakar",
+Suzuki,DR-650-DJEBEL,1993,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,DINK-200i,0,NC,Occasion,"Grand-Dakar, Dakar",
+Peugeot,furious-competition,2010,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",3387 km
+Yamaha,GRIZZLY-550,2013,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Maxster,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XT-(E)-600,1993,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",60800 km
+Piaggio,x-evo,2011,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",17000 km
+Yamaha,xj6,2013,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",4000 km
+Triumph,2012,2012,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+KTM,jakarta,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,2010,395 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",31000 km
+Aprilia,Sportcity,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,0,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,990,2008,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",60000 km
+Aprilia,Scarabeo-250,2007,5 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",70000 km
+Yamaha,X-Max,2011,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",50000 km
+Honda,HONDA-JAZZ,1998,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,125-R,2004,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",1200 km
+Piaggio,polaris,2011,3 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",3000 km
+Gilera,Runner,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2011,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z1000,2006,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",21000 km
+Gilera,GP-800,2010,1 250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,250,2006,NC,Occasion,"Grand-Dakar, Dakar",
+Bombardier,650DS,2009,1 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bombardier,650DS,2009,1 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Africa Twin,1990,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",57000 km
+Honda,Africa Twin,1990,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",57000 km
+Honda,Africa Twin,1990,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",57000 km
+MBK,Stunt,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,2018 QUAD-250-GRIZZLY,2010,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",2100 km
+Honda,sh-150,2004,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Yamaha,Raptor,2012,4 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",3500 km
+Yamaha,yfz-450,2008,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",1500 km
+Kymco,dagangy,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,2005 Ape,2011,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",6100 km
+Triumph,Triple,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,250,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Typoon,0,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Typoon,0,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,Bourgoumane,0,275 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,VFR 800,2009,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Rocket,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,MBK-OVETO,0,280 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,950-super-moto,2010,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+MBK,Booster,0,NC,Occasion,"Grand-Dakar, Dakar",
+Honda,hornet,2009,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",30000 km
+Yamaha,Majesti,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,2000,639 000 F CFA,Occasion,"Grand-Dakar, Dakar",90000 km
+Yamaha,majesty-250cm3,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Faser,0,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Ducati,848-Evo,0,3 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",9481 km
+Gilera,Runner,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,sh-150,0,NC,Occasion,"Grand-Dakar, Dakar",
+Honda,sh-150,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",49000 km
+Yamaha,Majesti,0,380 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,Stree Triple,2011,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Triumph,Stree Triple,2011,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",13000 km
+Triumph,Stree Triple,2011,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,ER6-N,2012,2 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",3000 km
+Piaggio,ET,0,NC,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Ninja,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Dominator,2004,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",45000 km
+Honda,Dominator,2004,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",45000 km
+Honda,Sh 300i,2012,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",2340 km
+KTM,990,2009,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",15000 km
+KTM,jakarta,2011,220 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Dink,2012,290 000 F CFA,Occasion,"Grand-Dakar, Dakar",26000 km
+Piaggio,X9,2008,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Piaggio,X9,2008,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Bombardier,650DS,1995,NC,Occasion,"Grand-Dakar, Dakar",18 km
+Piaggio,BUGGY,0,5 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Piaggio,MP3,2012,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Piaggio,Vespa,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,0,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,Stree Triple,2008,1 750 000 F CFA,Occasion,"Grand-Dakar, Dakar",10500 km
+Triumph,1050,2010,NC,Occasion,"Grand-Dakar, Dakar",26000 km
+Triumph,1050,2010,NC,Occasion,"Grand-Dakar, Dakar",26000 km
+Triumph,1050,2010,NC,Occasion,"Grand-Dakar, Dakar",26000 km
+Triumph,1050,2010,NC,Occasion,"Grand-Dakar, Dakar",26000 km
+Bmw,K1200RS,2012,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",20 km
+Piaggio,Energy,0,225 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Transalp,0,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",19009 km
+Yamaha,yfz-450,0,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,QUAD-LTZ-400,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,TTR-250,2004,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",6856 km
+Yamaha,TTR-250,2004,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",7385 km
+Suzuki,250-OZARK,0,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,QUAD-WOLVERINE,0,3 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,QUAD-BIG-BEAR-250,2007,2 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,QUAD-250-BRUIN,2010,3 400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,QUAD-450-RAPTOR,0,4 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,QUAD-525-SX,0,4 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,350-rancher,0,3 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bombardier,QUAD-200-RALLY,2005,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,450KXF,0,4 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,125-VARADERO,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,350-grizzly,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,350-grizzly,2006,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,600-BELGARDA,0,NC,Occasion,"Grand-Dakar, Dakar",
+Suzuki,DRZ-400,0,NC,Occasion,"Grand-Dakar, Dakar",
+Beta,400-rr,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,250-ttr,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,450-YFZ,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,0,NC,Occasion,"Grand-Dakar, Dakar",
+Bmw,K1200GT,2006,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",18000 km
+Bmw,R 100 GS,0,NC,Occasion,"Grand-Dakar, Dakar",
+Bmw,R1150RT,0,NC,Occasion,"Grand-Dakar, Dakar",27000 km
+Bmw,K75,0,NC,Occasion,"Grand-Dakar, Dakar",
+Aprilia,X9,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,DN-01,2012,4 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",421 km
+Honda,Panthéon,2005,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",155000 km
+Honda,FORESIGNT,2010,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Yamaha,T-Max,2012,3 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",19000 km
+Yamaha,MBK-80-CC,2012,310 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,450-LTR,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Honda-CBR-600,2009,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,2009,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",19000 km
+Aprilia,mana-850,0,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Daelim,125cc,2008,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",2 km
+Honda,FORESIGNT,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,HONDA-JAZZ,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Forseight,1997,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",47000 km
+Suzuki,125 EN,2008,1 950 000 F CFA,Occasion,"Grand-Dakar, Dakar",18000 km
+Piaggio,150-SUPER,0,990 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,WRF-250,2004,1 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2007,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",55000 km
+Aprilia,Sportcity,0,599 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,875 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,NC,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,495 000 F CFA,Occasion,"Grand-Dakar, Dakar",21000 km
+Piaggio,X9,2008,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",15000 km
+Piaggio,Liberty,2010,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",3100 km
+Yamaha,XC,2010,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",31000 km
+Triumph,Daytona-675,2010,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",20100 km
+Kawasaki,V-Max,0,NC,Occasion,"Grand-Dakar, Dakar",
+MBK,Booster,0,260 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,Stree Triple,0,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",6110 km
+Honda,Dominator,2000,850 000 F CFA,Occasion,"Grand-Dakar, Dakar",63000 km
+Gilera,2-temps,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,990,2011,5 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",8000 km
+Aprilia,Scarabeo-250,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Scarabeo-250,2004,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,1 650 000 F CFA,Occasion,"Grand-Dakar, Dakar",23000 km
+Piaggio,MP3,2012,1 650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,1 650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,1 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,1 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2012,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,SHI,2009,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2002,NC,Occasion,"Grand-Dakar, Dakar",20813 km
+Piaggio,ET,2004,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",25000 km
+Bmw,K1200GT,2004,2 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",27000 km
+Aprilia,sr-125,2006,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,tenere-660,1989,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",40000 km
+Yamaha,tenere-660,1989,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",40000 km
+Kawasaki,KLR-650,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,0,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Dominator,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Hexagon,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",180 km
+Piaggio,X8,2012,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,290 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2007,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2007,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2007,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,Bourgoumane,2009,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",115000 km
+Kawasaki,Z1000,2011,3 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",130 km
+Piaggio,ET300,2012,1 400 000 F CFA,Occasion,"Grand-Dakar, Dakar",156 km
+Piaggio,Zip,2006,160 000 F CFA,Occasion,"Grand-Dakar, Dakar",123 km
+Honda,SHI,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,125-R,2008,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",14000 km
+Yamaha,Fz6,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Fz6,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,FZ1,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,FZ1,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,FZ1,0,NC,Occasion,"Grand-Dakar, Dakar",
+Moto,Morini Z,0,NC,Occasion,"Grand-Dakar, Dakar",
+Aprilia,650cc,1997,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",666 km
+Gilera,typhon-2-temps,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,supermotard-950,0,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,2-temps,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,GS1150,2003,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",50000 km
+Piaggio,X9,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,2010,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",125 km
+Honda,FORESIGNT,0,195 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,1050,0,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,0,NC,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2011,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",14000 km
+Honda,SHI,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,2010,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Piaggio,Liberty,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,Daytona-675,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Fz6,0,NC,Occasion,"Grand-Dakar, Dakar",
+KTM,950,0,NC,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,2011,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,MBK,2010,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",180 km
+Piaggio,Free,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XC,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Yamaha,XC,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Yamaha,XC,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Piaggio,X8,2006,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2004,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,600-hornet,2011,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",26000 km
+Kawasaki,Z1000,2006,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",32000 km
+KTM,jakarta,2012,375 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Fily,2010,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",400 km
+Aprilia,Scarabeo,2008,220 000 F CFA,Occasion,"Grand-Dakar, Dakar",150 km
+Piaggio,X8,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X8,0,380 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X8,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,1000cm3,2013,3 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",13000 km
+Yamaha,X-city-250,2011,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,640,2005,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Honda,SHI,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",4000 km
+Honda,HONDA-JAZZ,2007,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Piaggio,1050 Skipper,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Faser,2000,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",67000 km
+Kymco,ET-125,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,TDM,2003,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,QUAD-LTZ-400,2004,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,1050,2008,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",18000 km
+Honda,Pantheon-150cm3,0,NC,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,2009,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,325 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,375 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-city-250,2012,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",14032 km
+Yamaha,X-city-250,2010,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",44000 km
+Yamaha,X-Max,2011,6 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",43000 km
+Triumph,Stree Triple,0,2 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,0,140 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,2009,320 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2010,3 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z1000,2010,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Kawasaki,Z 750,2011,2 350 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Honda,Sh 300i,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",16000 km
+Suzuki,GT-450,1999,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",400000 km
+Triumph,1050,2008,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Piaggio,X9,0,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Sportcity,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,2004,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,majesty-250cm3,2004,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Nexus,0,NC,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Piaggio,X8,2009,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,2010,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,2011,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,2010,275 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,jakarta,2012,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",23 km
+Suzuki,650 competition,2008,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2010,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,125-R,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Arobase-150,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XT,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2012,4 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",50000 km
+Honda,INTEGRA-700,2012,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",6000 km
+Daelim,125cc,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Booster,2002,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",3500 km
+Honda,600XR,2002,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",9 km
+Piaggio,1050 Skipper,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Zip,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,YBR,2009,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",16000 km
+Piaggio,MP3,0,NC,Occasion,"Grand-Dakar, Dakar",
+Piaggio,MP3,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,gsxr,2006,3 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",14400 km
+Honda,HONDA-JAZZ,0,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,2011,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",50 km
+MBK,Stunt,2010,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",89 km
+Honda,Sh 300i,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",3500 km
+Suzuki,gsxr,2004,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",50000 km
+Suzuki,gsxr,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,R 100 GS,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",240 km
+Piaggio,Vespa,0,375 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,480 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,0,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,650 competition,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2006,770 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,Stree Triple,2010,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",3564 km
+Yamaha,Majesti,2006,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,2011,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",140 km
+Yamaha,XC,2011,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",180 km
+Honda,FORESIGNT,2003,850 000 F CFA,Occasion,"Grand-Dakar, Dakar",13000 km
+Yamaha,majesty-250cm3,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,ER6-N,2008,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Piaggio,Typhoon,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,QUAD-LTZ-400,0,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,r6,2008,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,450-YFZ,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,450-YFZ,2009,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,yfz-450,2008,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,yfz-450,2009,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,RAPTOR-350,2009,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,RAPTOR-350,2009,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Raptor,2012,2 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z750,2010,2 750 000 F CFA,Occasion,"Grand-Dakar, Dakar",4000 km
+Kawasaki,Z1000,2009,2 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",9000 km
+Bmw,K1300R,2011,4 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",6000 km
+Buell,1125r,2012,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",2900 km
+Aprilia,Leonardo,2006,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",20 km
+Piaggio,Liberty,2007,370 000 F CFA,Occasion,"Grand-Dakar, Dakar",140 km
+Yamaha,Majesti,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,450-LTR,2008,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XTE-600,0,NC,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XTE-600,0,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,2010,2 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",2992 km
+KTM,950-ADVENTURE,2005,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",30749 km
+Yamaha,TTR-250,2003,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",5350 km
+Yamaha,250-BEAR-TRACKER,2008,2 400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,T-Max,0,2 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",3195 km
+Yamaha,450-WRF,2007,2 400 000 F CFA,Occasion,"Grand-Dakar, Dakar",14236 km
+Honda,CRF-450-HM,2006,2 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XTE-600,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,600-TTR-BELGARDA,0,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",13014 km
+KTM,950-ADVENTURE,0,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",31456 km
+Yamaha,RAPTOR-700,0,3 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,750-DORSO-DURO,0,3 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,690-SMCR,0,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,GS1150,0,3 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,660-TENERE,0,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,750-SHIVER,0,3 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Husqvarna,sm 610,0,3 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,RAPTOR-350,0,2 900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,DR-650-DJEBEL,0,1 100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,GS-1200,0,3 650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,650-V-STORM,0,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,TTR-600,0,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XTE-600,0,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Husqvarna,510 SMR,2008,2 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",5000 km
+Husqvarna,510 SMR,2010,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",6500 km
+Piaggio,Liberty,2002,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Booster,0,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Booster,2008,850 000 F CFA,Occasion,"Grand-Dakar, Dakar",100 km
+MBK,Nitro,2009,170 000 F CFA,Occasion,"Grand-Dakar, Dakar",100 km
+Piaggio,MP3,2015,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Piaggio,MP3,2015,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",12000 km
+Yamaha,Diversion,1998,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",38000 km
+Kymco,Xciting 500 cc,0,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kymco,Xciting 500cc,0,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Nitro,0,100 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,NC,Occasion,"Grand-Dakar, Dakar",
+Cagiva,routuier,2010,475 500 F CFA,Occasion,"Grand-Dakar, Dakar",200 km
+Gilera,Runner,2010,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",40000 km
+Yamaha,TENERE-600,0,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,DR-650-DJEBEL,0,150 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2005,975 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,nar,2011,425 000 F CFA,Occasion,"Grand-Dakar, Dakar",5 km
+Piaggio,Liberty,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Ninja,2004,4 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,cygnus,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Zip,2014,325 000 F CFA,Occasion,"Grand-Dakar, Dakar",400 km
+Suzuki,125 EN,2012,1 000 000 F CFA,Occasion,"Grand-Dakar, Dakar",20000 km
+Piaggio,Liberty,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,GP-800,0,1 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Runner,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Stalker-kat,0,325 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Aerox-Nitro,2014,325 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2014,390 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,2015,300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Nexus,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Typoon,2016,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Typoon,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Africa Twin,0,NC,Occasion,"Grand-Dakar, Dakar",
+MBK,Stunt,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",6000 km
+MBK,Booster,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Bmw,R 100 GS,1994,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",65000 km
+Piaggio,Beverly,0,1 450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,675 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Africa Twin,1991,1 600 000 F CFA,Occasion,"Grand-Dakar, Dakar",53000 km
+Suzuki,125 EN,2010,750 000 F CFA,Occasion,"Grand-Dakar, Dakar",14000 km
+Piaggio,Hexagon,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Hexagon,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,275 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Free,0,200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+KTM,990,2010,7 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",4800 km
+Yamaha,TDM,1997,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",41000 km
+Triumph,Triple,2009,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",6000 km
+Kawasaki,Z750,2009,2 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",8000 km
+Kawasaki,Ninja,2008,2 800 000 F CFA,Occasion,"Grand-Dakar, Dakar",10000 km
+Honda,Dominator,0,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Suzuki,Burgman,0,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Majesti,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Triumph,Stree Triple,0,2 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,0,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,Panthéon,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,Panthéon,0,1 200 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,ETX,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,350 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,125,2010,800 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Liberty,0,600 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Panthéon,0,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,0,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Kawasaki,Z 750,0,1 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",29000 km
+Piaggio,X9,2000,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,X9,2008,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Gilera,Nexus,2008,1 700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XC,2003,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,SYM,2009,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,X-Max,2009,1 300 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2000,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,2003,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2000,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Runner,2001,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2001,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2000,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2000,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2000,900 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XC,2003,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Beverly,2000,1 500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Yamaha,XC,2003,950 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,2003,650 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,1050 Skipper,0,550 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Runner,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Aprilia,Leonardo,0,400 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Vespa,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Peugeot,125,0,500 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,SH,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+MBK,Majesty,0,450 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Piaggio,Runner,0,700 000 F CFA,Occasion,"Grand-Dakar, Dakar",
+Honda,VF,0,250 000 F CFA,Occasion,"Grand-Dakar, Dakar",

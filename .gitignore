@@ -1,0 +1,13 @@
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Fichiers personnels et temporaires (non publics)
+Guide_explicatif_Projet_Data_Collection.pdf
+Presentation_Projet_Data_Collection.pptx
+~$*
+Examen_Data_Collection_local*.ipynb
+*_exec.ipynb
